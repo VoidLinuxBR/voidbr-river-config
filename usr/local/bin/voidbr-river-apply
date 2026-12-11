@@ -15,9 +15,6 @@ TWEAKS="${XDG_CONFIG_HOME:-$HOME/.config}/river/voidbr-tweaks.sh"
 # shellcheck disable=SC1090
 [ -r "$TWEAKS" ] && . "$TWEAKS"
 
-: "${VOIDBR_KB_LAYOUT:=br}"
-: "${VOIDBR_KB_VARIANT=abnt2}"   # vazio = sem variante (ex.: us)
-: "${VOIDBR_KB_MODEL:=abnt2}"
 : "${VOIDBR_REPEAT_RATE:=50}"
 : "${VOIDBR_REPEAT_DELAY:=300}"
 : "${VOIDBR_TAP:=enabled}"
@@ -38,10 +35,12 @@ TWEAKS="${XDG_CONFIG_HOME:-$HOME/.config}/river/voidbr-tweaks.sh"
 : "${VOIDBR_SCREEN_OFF_MIN:=10}"
 
 aplicar_river() {
-	if [ -n "$VOIDBR_KB_VARIANT" ]; then
-		riverctl keyboard-layout -model "$VOIDBR_KB_MODEL" -variant "$VOIDBR_KB_VARIANT" "$VOIDBR_KB_LAYOUT"
+	# Teclado: o do sistema (/etc/rc.conf), igual ao do terminal e da tela de login.
+	# Para trocar: aba Idioma e região do voidbr-river-tweaks (ou sudo voidbr-keyboard <KEYMAP>)
+	if [ -x /usr/local/bin/voidbr-session-keyboard ]; then
+		/usr/local/bin/voidbr-session-keyboard -q river
 	else
-		riverctl keyboard-layout -model "$VOIDBR_KB_MODEL" "$VOIDBR_KB_LAYOUT"
+		riverctl keyboard-layout -model abnt2 -variant abnt2 br
 	fi
 	riverctl set-repeat "$VOIDBR_REPEAT_RATE" "$VOIDBR_REPEAT_DELAY"
 

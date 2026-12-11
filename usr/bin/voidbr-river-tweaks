@@ -3,7 +3,7 @@
 #
 #   voidbr-river-tweaks
 #   Created: sex 20 nov 2026 12:14:00 -04
-#   Altered: sex 20 nov 2026 13:05:00 -04
+#   Altered: qui 10 dez 2026 23:59:20 -04
 #
 #   Copyright (c) 2026, Vilmar Catafesta <vcatafesta@gmail.com>
 #   Copyright (c) 2026, VoidLinuxBR Team
@@ -25,6 +25,12 @@
 #     voidbr-river-power (botões do tamanho da tela).
 #   - v1.3 (2026-11-20): nomes dos atalhos novos (guia, captura de tela,
 #     histórico da área de transferência).
+#   - v1.4 (2026-12-10): Abas "🌐 Idioma e região" (voidbr-utils: idioma, teclado e fuso
+#     horário, cada um com o próprio botão) e "🔐 Tela de login" (voidbr-sddm-themes,
+#     no mesmo ✅ Aplicar do app), as mesmas dos outros voidbr-*-tweaks. O layout do
+#     teclado passa a ser o do sistema (/etc/rc.conf), fonte única do VoidBR: o
+#     voidbr-river-apply chama o voidbr-session-keyboard. Sai a lista de layouts da
+#     aba Teclado, mouse e atalhos.
 #
 #   Redistribution and use in source and binary forms, with or without
 #   modification, are permitted provided that the following conditions
@@ -84,7 +90,7 @@ import threading
 gi.require_version("Gtk", "4.0")
 from gi.repository import Gtk, GLib, Gio
 
-VERSAO = "1.3"
+VERSAO = "1.4"
 APP_ID = "org.voidbr.RiverTweaks"
 
 HOME = os.path.expanduser("~")
@@ -134,7 +140,6 @@ PADRAO = {
     "papel": PAPEL_VOIDBR,
     "papel_modo": "fill",
     "papel_bloqueio": True,
-    "teclado": "br|abnt2|abnt2",
     "repeticao_taxa": 50,
     "repeticao_atraso": 300,
     "toque": True,
@@ -174,11 +179,6 @@ NOVAS = [("top", "No topo (vira a janela principal)"), ("bottom", "No fim da pil
 MODOS_PAPEL = [("fill", "Preencher (corta as sobras)"), ("fit", "Ajustar (mostra inteira)"),
                ("center", "Centralizar (tamanho original)"), ("stretch", "Esticar"),
                ("tile", "Lado a lado")]
-# layout|variante|modelo
-TECLADOS = [("br|abnt2|abnt2", "Português (Brasil) ABNT2"),
-            ("us||pc105", "Inglês (EUA)"),
-            ("us|intl|pc105", "Inglês (EUA) internacional, com acentos"),
-            ("pt||pc105", "Português (Portugal)")]
 TEMPOS_BLOQUEIO = [(0, "Nunca"), (1, "1 minuto"), (2, "2 minutos"), (5, "5 minutos"),
                    (10, "10 minutos"), (15, "15 minutos"), (30, "30 minutos")]
 TEMPOS_TELA = [(0, "Nunca"), (2, "2 minutos"), (5, "5 minutos"), (10, "10 minutos"),
@@ -460,11 +460,9 @@ def valores_atuais():
 
 
 def gravar_tweaks_sh(v):
-    layout, variante, modelo = v["teclado"].split("|")
+    # o layout do teclado é do sistema (/etc/rc.conf): o voidbr-river-apply o lê
+    # pelo voidbr-session-keyboard
     linhas = {
-        "VOIDBR_KB_LAYOUT": layout,
-        "VOIDBR_KB_VARIANT": variante,
-        "VOIDBR_KB_MODEL": modelo,
         "VOIDBR_REPEAT_RATE": int(v["repeticao_taxa"]),
         "VOIDBR_REPEAT_DELAY": int(v["repeticao_atraso"]),
         "VOIDBR_TAP": "enabled" if v["toque"] else "disabled",
@@ -543,7 +541,7 @@ def _apply(parte):
 GRUPOS = {
     "barra": ["barra_posicao", "barra_altura", "barra_estilo", "modulos", "destaque"],
     "aparencia": ["gtk_tema", "icones", "cursor", "cursor_tamanho"],
-    "river": ["destaque", "borda", "foco", "novas", "teclado", "repeticao_taxa",
+    "river": ["destaque", "borda", "foco", "novas", "repeticao_taxa",
               "repeticao_atraso", "toque", "rolagem_natural", "velocidade", "cursor",
               "cursor_tamanho"],
     "layout": ["espaco", "area_lugar", "area_proporcao"],
@@ -614,6 +612,11 @@ def restaurar(base, progresso=lambda _t: None):
     if txt is None:
         raise RuntimeError(f"{EXEMPLO_RIVER} não encontrado (pacote river).")
     txt = txt.replace("spawn foot", "spawn xfce4-terminal")
+    # o teclado continua o do sistema (/etc/rc.conf), igual ao do terminal e da tela de login
+    primeira, _sep, resto = txt.partition("\n")
+    txt = (f"{primeira}\n\n# Teclado do sistema (/etc/rc.conf)\n"
+           f"[ -x /usr/local/bin/voidbr-session-keyboard ] && "
+           f"/usr/local/bin/voidbr-session-keyboard -q river\n{resto}")
     _gravar(RIVER_INIT, txt)
     os.chmod(RIVER_INIT, 0o755)
     return pasta, False
@@ -715,6 +718,36 @@ class JanelaTweaks(Gtk.ApplicationWindow):
             rolagem = Gtk.ScrolledWindow(hscrollbar_policy=Gtk.PolicyType.NEVER)
             rolagem.set_child(fabrica())
             self.indice_aba[chave] = self.abas.append_page(rolagem, Gtk.Label(label=rotulo))
+        sys.path.insert(0, "/usr/lib/voidbr")
+        # aba "Idioma e região": vem do voidbr-utils (só aparece se ele estiver instalado);
+        # cada parte tem o próprio botão, o ✅ Aplicar daqui não mexe nela
+        try:
+            import voidbr_regiao_aba
+            rolagem = Gtk.ScrolledWindow(hscrollbar_policy=Gtk.PolicyType.NEVER)
+            rolagem.set_child(voidbr_regiao_aba.criar_aba(self))
+            self.indice_aba["regiao"] = self.abas.append_page(
+                rolagem, Gtk.Label(label="🌐 Idioma e região"))
+        except ImportError:
+            pass  # sem o voidbr-utils novo: o app segue sem a aba
+        except Exception as erro:  # noqa: BLE001 - erro na aba não derruba o app
+            print(f"aba Idioma e região desligada: {erro}", file=sys.stderr)
+        # aba "Tela de login": vem do voidbr-sddm-themes (só aparece se ele estiver instalado)
+        self.aba_login = None
+        try:
+            import voidbr_sddm_aba
+            rolagem = Gtk.ScrolledWindow(hscrollbar_policy=Gtk.PolicyType.NEVER)
+            try:
+                self.aba_login = voidbr_sddm_aba.criar_aba(self, com_botao=False)
+            except TypeError:  # voidbr-sddm-themes antigo: a aba vem com o botão próprio
+                self.aba_login = voidbr_sddm_aba.criar_aba(self)
+            rolagem.set_child(self.aba_login)
+            self.indice_aba["login"] = self.abas.append_page(
+                rolagem, Gtk.Label(label="🔐 Tela de login"))
+        except ImportError:
+            pass  # sem o voidbr-sddm-themes: o app segue sem a aba
+        except Exception as erro:  # noqa: BLE001 - erro na aba não derruba o app
+            self.aba_login = None
+            print(f"aba Tela de login desligada: {erro}", file=sys.stderr)
         caixa.append(self.abas)
 
         st = Gtk.Box(orientation=Gtk.Orientation.VERTICAL)
@@ -877,7 +910,8 @@ class JanelaTweaks(Gtk.ApplicationWindow):
 
     def _aba_teclado(self):
         g = self._grade("Teclado")
-        self.w_teclado = self._lista(g, "Layout", list(TECLADOS))
+        self._aviso(g, "ℹ️ O layout do teclado é o do sistema, o mesmo do terminal e da tela "
+                       "de login: troque na aba 🌐 Idioma e região.")
         self.w_rep_atraso = self._escala(g, "Atraso para repetir a tecla", 150, 800, 50, " ms")
         self.w_rep_taxa = self._escala(g, "Velocidade da repetição", 10, 80, 5, "/s")
         self._secao(g, "Mouse e touchpad")
@@ -941,7 +975,6 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         _escolha(self.w_papel, self.op_papel, v["papel"])
         _escolha(self.w_papel_modo, self.w_papel_modo._opcoes, v["papel_modo"])
         self.w_papel_bloqueio.set_active(v["papel_bloqueio"])
-        _escolha(self.w_teclado, self.w_teclado._opcoes, v["teclado"])
         self.w_rep_atraso.set_value(v["repeticao_atraso"])
         self.w_rep_taxa.set_value(v["repeticao_taxa"])
         self.w_toque.set_active(v["toque"])
@@ -972,7 +1005,6 @@ class JanelaTweaks(Gtk.ApplicationWindow):
             "papel": self._valor_dd(self.w_papel) or a["papel"],
             "papel_modo": self._valor_dd(self.w_papel_modo),
             "papel_bloqueio": self.w_papel_bloqueio.get_active(),
-            "teclado": self._valor_dd(self.w_teclado),
             "repeticao_taxa": int(self.w_rep_taxa.get_value()),
             "repeticao_atraso": int(self.w_rep_atraso.get_value()),
             "toque": self.w_toque.get_active(),
@@ -995,6 +1027,10 @@ class JanelaTweaks(Gtk.ApplicationWindow):
     # ----- botões -----
 
     def ao_clicar_aplicar(self, *_):
+        # a tela de login (aba do voidbr-sddm-themes) vai junto no mesmo Aplicar
+        pendente = getattr(self.aba_login, "pendente", None)  # aba antiga não tem
+        if pendente is not None and pendente():
+            self.aba_login.aplicar()
         v = self.coletar()
         self.b_aplicar.set_sensitive(False)
 
@@ -1011,7 +1047,8 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         if erro:
             self.status(f"⚠️ {erro}")
         elif not feito:
-            self.status("ℹ️ Nada mudou.")
+            if not getattr(self.aba_login, "ocupado", False):
+                self.status("ℹ️ Nada mudou.")
         else:
             self.antes = v
             quando = "" if river_rodando() else " Vale no próximo login."
@@ -1158,7 +1195,7 @@ def main():
         print(f"voidbr-river-tweaks {VERSAO}")
         return 0
     if "--help" in args or "-h" in args:
-        print("Uso: voidbr-river-tweaks [--aba barra|aparencia|janelas|papel|teclado|energia]\n"
+        print("Uso: voidbr-river-tweaks [--aba barra|aparencia|janelas|papel|teclado|energia|regiao|login]\n"
               "                           [--padrao-voidbr | --padrao-river]")
         return 0
     if "--padrao-voidbr" in args or "--padrao-river" in args:

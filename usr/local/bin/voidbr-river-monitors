@@ -23,6 +23,11 @@ import re
 import subprocess
 import sys
 import tempfile
+
+# Tradução (gettext): textos em pt_BR, traduzidos por
+# /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-river-monitors.mo
+import gettext  # noqa: E402
+_ = gettext.translation("voidbr-river-monitors", "/usr/share/locale", fallback=True).gettext
 import time
 
 KANSHI = os.path.join(os.environ.get("XDG_CONFIG_HOME") or os.path.expanduser("~/.config"),
@@ -145,7 +150,7 @@ def salvar(saidas):
     else:
         subprocess.Popen(["kanshi"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
                          start_new_session=True)
-    print(f"Perfil {nome_perfil(saidas)} gravado em {KANSHI}")
+    print(_("Perfil %s gravado em %s") % (nome_perfil(saidas), KANSHI))
 
 
 def autoescala(saidas):
@@ -177,7 +182,7 @@ def tamanho(saidas):
 def main():
     saidas = ler_saidas()
     if not saidas:
-        print("wlr-randr não respondeu (o River está rodando?)", file=sys.stderr)
+        print(_("wlr-randr não respondeu (o River está rodando?)"), file=sys.stderr)
         return 1
     if "--save" in sys.argv:
         salvar(saidas)

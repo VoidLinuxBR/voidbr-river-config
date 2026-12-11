@@ -7,11 +7,19 @@
 # Uso: voidbr-river-power [LARGURAxALTURA]
 # Com escala (ex.: 4K em 2.0), usa o tamanho lógico da tela.
 # Chamado de novo com o menu aberto, fecha o menu.
+# Os nomes dos botões saem no idioma da sessão: o "text" do layout é trocado
+# pela tradução conforme o "label" (lock, logout, suspend, reboot, shutdown...).
 # ====================================================================
+# Tradução (gettext): textos em pt_BR, traduzidos por /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-river-power.mo
+export TEXTDOMAINDIR=/usr/share/locale
+export TEXTDOMAIN=voidbr-river-power
+command -v gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
 pkill -x wlogout && exit 0
 
 CSS_ORIGEM="${XDG_CONFIG_HOME:-$HOME/.config}/wlogout/style.css"
 CSS_TMP="${XDG_RUNTIME_DIR:-/tmp}/voidbr-wlogout.css"
+LAYOUT_ORIGEM="${XDG_CONFIG_HOME:-$HOME/.config}/wlogout/layout"
+LAYOUT_TMP="${XDG_RUNTIME_DIR:-/tmp}/voidbr-wlogout.layout"
 BOTOES=5
 ESPACO=24
 
@@ -53,5 +61,17 @@ texto=$((alto * 52 / 100))
 sed -e "s/@ICONE@/${icone}/g" -e "s/@ICONE_Y@/${icone_y}/g" -e "s/@TEXTO@/${texto}/g" \
 	"$CSS_ORIGEM" >"$CSS_TMP"
 
-exec wlogout -C "$CSS_TMP" -b "$BOTOES" -c "$ESPACO" \
+# nomes dos botões traduzidos (o layout do usuário continua mandando nas ações)
+awk -v lock="$(gettext 'Bloquear')" -v logout="$(gettext 'Sair')" \
+	-v suspend="$(gettext 'Suspender')" -v hibernate="$(gettext 'Hibernar')" \
+	-v reboot="$(gettext 'Reiniciar')" -v shutdown="$(gettext 'Desligar')" '
+	/"label"[[:space:]]*:/ { match($0, /:[[:space:]]*"[^"]*"/); lab = substr($0, RSTART, RLENGTH); gsub(/[:" \t]/, "", lab) }
+	/"text"[[:space:]]*:/ {
+		t = (lab == "lock") ? lock : (lab == "logout") ? logout : (lab == "suspend") ? suspend : \
+		    (lab == "hibernate") ? hibernate : (lab == "reboot") ? reboot : (lab == "shutdown") ? shutdown : ""
+		if (t != "") { gsub(/"/, "\\\"", t); sub(/:[[:space:]]*"[^"]*"/, ": \"" t "\"") }
+	}
+	{ print }' "$LAYOUT_ORIGEM" >"$LAYOUT_TMP" 2>/dev/null || cp "$LAYOUT_ORIGEM" "$LAYOUT_TMP"
+
+exec wlogout -l "$LAYOUT_TMP" -C "$CSS_TMP" -b "$BOTOES" -c "$ESPACO" \
 	-T "$cima" -B "$cima" -L "$lados" -R "$lados"

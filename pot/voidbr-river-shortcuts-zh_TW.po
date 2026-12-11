@@ -1,0 +1,184 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-river-shortcuts package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-river-shortcuts\n"
+"POT-Creation-Date: 2026-12-11 06:31-0400\n"
+"PO-Revision-Date: 2026-12-11 06:31-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: zh_TW <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: usr/local/bin/voidbr-river-shortcuts:28 usr/local/bin/voidbr-river-shortcuts:29 usr/local/bin/voidbr-river-shortcuts:30 usr/local/bin/voidbr-river-shortcuts:31 usr/local/bin/voidbr-river-shortcuts:32 usr/local/bin/voidbr-river-shortcuts:33 usr/local/bin/voidbr-river-shortcuts:34 usr/local/bin/voidbr-river-shortcuts:55
+msgid "Aplicativos"
+msgstr "應用程式"
+
+#: usr/local/bin/voidbr-river-shortcuts:28
+msgid "Terminal"
+msgstr "終端機"
+
+#: usr/local/bin/voidbr-river-shortcuts:29 usr/local/bin/voidbr-river-shortcuts:30
+msgid "Abrir aplicativos (fuzzel)"
+msgstr "開啟應用程式（fuzzel）"
+
+#: usr/local/bin/voidbr-river-shortcuts:31
+msgid "Gerenciador de arquivos"
+msgstr "檔案管理員"
+
+#: usr/local/bin/voidbr-river-shortcuts:32
+msgid "VoidBR River Tweaks (ajustes)"
+msgstr "VoidBR River Tweaks（設定）"
+
+#: usr/local/bin/voidbr-river-shortcuts:33
+msgid "Central de notificações"
+msgstr "通知中心"
+
+#: usr/local/bin/voidbr-river-shortcuts:34
+msgid "Histórico da área de transferência"
+msgstr "剪貼簿記錄"
+
+#: usr/local/bin/voidbr-river-shortcuts:35 usr/local/bin/voidbr-river-shortcuts:36 usr/local/bin/voidbr-river-shortcuts:37 usr/local/bin/voidbr-river-shortcuts:55
+msgid "Captura de tela"
+msgstr "螢幕擷圖"
+
+#: usr/local/bin/voidbr-river-shortcuts:35
+msgid "Capturar uma área"
+msgstr "擷取區域"
+
+#: usr/local/bin/voidbr-river-shortcuts:36
+msgid "Capturar a tela inteira"
+msgstr "擷取全螢幕"
+
+#: usr/local/bin/voidbr-river-shortcuts:37
+msgid "Capturar uma área e anotar"
+msgstr "擷取區域並加註"
+
+#: usr/local/bin/voidbr-river-shortcuts:38 usr/local/bin/voidbr-river-shortcuts:39 usr/local/bin/voidbr-river-shortcuts:55
+msgid "Foco"
+msgstr "焦點"
+
+#: usr/local/bin/voidbr-river-shortcuts:38
+msgid "Próxima janela"
+msgstr "下一個視窗"
+
+#: usr/local/bin/voidbr-river-shortcuts:39
+msgid "Janela anterior"
+msgstr "上一個視窗"
+
+#: usr/local/bin/voidbr-river-shortcuts:40 usr/local/bin/voidbr-river-shortcuts:41 usr/local/bin/voidbr-river-shortcuts:42 usr/local/bin/voidbr-river-shortcuts:43 usr/local/bin/voidbr-river-shortcuts:44 usr/local/bin/voidbr-river-shortcuts:45 usr/local/bin/voidbr-river-shortcuts:55
+msgid "Mover e redimensionar"
+msgstr "移動和調整大小"
+
+#: usr/local/bin/voidbr-river-shortcuts:40
+msgid "Trocar com a próxima janela"
+msgstr "與下一個視窗交換"
+
+#: usr/local/bin/voidbr-river-shortcuts:41
+msgid "Trocar com a janela anterior"
+msgstr "與上一個視窗交換"
+
+#: usr/local/bin/voidbr-river-shortcuts:42
+msgid "Diminuir a área principal"
+msgstr "縮小主區域"
+
+#: usr/local/bin/voidbr-river-shortcuts:43
+msgid "Aumentar a área principal"
+msgstr "擴大主區域"
+
+#: usr/local/bin/voidbr-river-shortcuts:44
+msgid "Mover a janela (arrastar)"
+msgstr "移動視窗（拖曳）"
+
+#: usr/local/bin/voidbr-river-shortcuts:45
+msgid "Redimensionar a janela (arrastar)"
+msgstr "調整視窗大小（拖曳）"
+
+#: usr/local/bin/voidbr-river-shortcuts:46 usr/local/bin/voidbr-river-shortcuts:47 usr/local/bin/voidbr-river-shortcuts:48 usr/local/bin/voidbr-river-shortcuts:49 usr/local/bin/voidbr-river-shortcuts:55
+msgid "Janelas"
+msgstr "視窗"
+
+#: usr/local/bin/voidbr-river-shortcuts:46
+msgid "Tornar a janela principal"
+msgstr "設為主視窗"
+
+#: usr/local/bin/voidbr-river-shortcuts:47
+msgid "Fechar a janela"
+msgstr "關閉視窗"
+
+#: usr/local/bin/voidbr-river-shortcuts:48
+msgid "Janela flutuante / encaixada"
+msgstr "視窗浮動 / 並排"
+
+#: usr/local/bin/voidbr-river-shortcuts:49
+msgid "Tela cheia"
+msgstr "全螢幕"
+
+#: usr/local/bin/voidbr-river-shortcuts:50 usr/local/bin/voidbr-river-shortcuts:51 usr/local/bin/voidbr-river-shortcuts:52 usr/local/bin/voidbr-river-shortcuts:53 usr/local/bin/voidbr-river-shortcuts:56
+msgid "Sistema"
+msgstr "系統"
+
+#: usr/local/bin/voidbr-river-shortcuts:50
+msgid "Bloquear a tela"
+msgstr "鎖定螢幕"
+
+#: usr/local/bin/voidbr-river-shortcuts:51
+msgid "Menu de energia (sair, desligar…)"
+msgstr "電源選單（登出、關機…）"
+
+#: usr/local/bin/voidbr-river-shortcuts:52
+msgid "Mostrar ou ocultar este guia"
+msgstr "顯示或隱藏本指南"
+
+#: usr/local/bin/voidbr-river-shortcuts:53
+msgid "Sair do River"
+msgstr "結束 River"
+
+#: usr/local/bin/voidbr-river-shortcuts:56 usr/local/bin/voidbr-river-shortcuts:94
+msgid "Tags (áreas de trabalho)"
+msgstr "標籤（工作區）"
+
+#: usr/local/bin/voidbr-river-shortcuts:56 usr/local/bin/voidbr-river-shortcuts:88
+msgid "Outros"
+msgstr "其他"
+
+#: usr/local/bin/voidbr-river-shortcuts:57
+msgid "botão esquerdo"
+msgstr "左鍵"
+
+#: usr/local/bin/voidbr-river-shortcuts:57
+msgid "botão direito"
+msgstr "右鍵"
+
+#: usr/local/bin/voidbr-river-shortcuts:58
+msgid "botão do meio"
+msgstr "中鍵"
+
+#: usr/local/bin/voidbr-river-shortcuts:95
+msgid "Ir para a tag 1 a 9"
+msgstr "前往標籤 1 到 9"
+
+#: usr/local/bin/voidbr-river-shortcuts:96
+msgid "Mandar a janela para a tag 1 a 9"
+msgstr "將視窗傳送到標籤 1 到 9"
+
+#: usr/local/bin/voidbr-river-shortcuts:116
+msgid "Atalhos do River"
+msgstr "River 快速鍵"
+
+#: usr/local/bin/voidbr-river-shortcuts:127
+msgid "Atalhos do VoidBR River"
+msgstr "VoidBR River 快速鍵"
+
+#: usr/local/bin/voidbr-river-shortcuts:146
+#, python-format
+msgid "Nenhum atalho encontrado em %s"
+msgstr "在 %s 中找不到快速鍵"
+
+#: usr/local/bin/voidbr-river-shortcuts:152
+msgid "Mod = Super · lidos do ~/.config/river/init · pressione qualquer tecla para fechar"
+msgstr "Mod = Super · 讀取自 ~/.config/river/init · 按任意鍵關閉"

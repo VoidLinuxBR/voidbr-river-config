@@ -40,7 +40,7 @@ riverctl map normal Super Print spawn '/usr/local/bin/voidbr-river-screenshot ed
 riverctl map normal Super V spawn /usr/local/bin/voidbr-river-clipboard
 
 # App launcher
-riverctl map normal Super D spawn fuzzel
+riverctl map normal Super D spawn /usr/local/bin/voidbr-river-fuzzel
 
 # File manager
 riverctl map normal Super E spawn thunar

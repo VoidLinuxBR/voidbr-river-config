@@ -28,9 +28,11 @@
   // Menu de aplicativos (fuzzel)
   "custom/menu": {
     "format": "  VoidBR",
+    "exec": "/usr/local/bin/voidbr-river-waybar-tip menu",
+    "return-type": "json",
+    "interval": "once",
     "tooltip": true,
-    "tooltip-format": "Clique: aplicativos (Super + D)\nDireito: VoidBR River Tweaks (Super + F1)",
-    "on-click": "pkill -x fuzzel || fuzzel",
+    "on-click": "/usr/local/bin/voidbr-river-fuzzel",
     "on-click-right": "voidbr-river-tweaks"
   },
   // Tags do River: clique = ir para a tag | clique-direito = mostrar junto
@@ -55,7 +57,7 @@
     "status-icons": {
       "paused": "󰏤"
     },
-    "tooltip-format": "{artist} - {title}\nClique: tocar/pausar | Scroll: faixa",
+    "tooltip-format": "{artist} - {title}",
     "on-scroll-up": "playerctl next",
     "on-scroll-down": "playerctl previous"
   },
@@ -64,7 +66,7 @@
     "format": "{icon} {volume}%",
     "format-muted": "󰝟 {volume}%",
     "format-icons": ["󰕿", "󰖀", "󰕾"],
-    "tooltip-format": "{node_name}\nClique: mixer | Direito: mudo | Scroll: volume",
+    "tooltip-format": "{node_name}",
     "on-click": "pavucontrol",
     "on-click-right": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
     "scroll-step": 5
@@ -72,8 +74,8 @@
   "network": {
     "format-wifi": "󰖩 {essid}",
     "format-ethernet": "󰈀 {ifname}",
-    "format-disconnected": "󰖪 offline",
-    "tooltip-format": "{ifname}: {ipaddr}/{cidr}\nClique: conexões de rede",
+    "format-disconnected": "󰖪",
+    "tooltip-format": "{ifname}: {ipaddr}/{cidr}",
     "on-click": "nm-connection-editor"
   },
   "cpu": {
@@ -94,9 +96,8 @@
     "states": { "warning": 25, "critical": 10 }
   },
   "clock": {
-    "format": " {:%H:%M   %d/%m/%Y}",
-    "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
-    "locale": "pt_BR.UTF-8"
+    "format": " {:L%H:%M   %x}",
+    "tooltip-format": "<big>{:L%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
   },
   "tray": {
     "icon-size": 16,
@@ -105,7 +106,7 @@
   "backlight": {
     "format": "{icon} {percent}%",
     "format-icons": ["󰃞", "󰃟", "󰃠"],
-    "tooltip-format": "Brilho da tela\nScroll: ajustar",
+    "tooltip-format": "{percent}%",
     "on-scroll-up": "/usr/local/bin/voidbr-river-osd brilho +",
     "on-scroll-down": "/usr/local/bin/voidbr-river-osd brilho -"
   },
@@ -128,13 +129,11 @@
       "activated": "",
       "deactivated": "󰛊"
     },
-    "tooltip-format-activated": "Manter acordado: ATIVADO",
-    "tooltip-format-deactivated": "Manter acordado: desligado"
+    "tooltip": false
   },
   // Central de notificações (swaync): clique abre o painel, direito = não perturbe
   "custom/notification": {
     "tooltip": true,
-    "tooltip-format": "Notificações (Super + N)\nDireito: não perturbe",
     "format": "{icon}",
     "format-icons": {
       "notification": "󱅫",
@@ -156,8 +155,10 @@
   // Menu de energia em tela cheia (wlogout) - Super + Shift + E
   "custom/power": {
     "format": " 󰐥 ",
+    "exec": "/usr/local/bin/voidbr-river-waybar-tip power",
+    "return-type": "json",
+    "interval": "once",
     "tooltip": true,
-    "tooltip-format": "Bloquear / Sair / Suspender / Reiniciar / Desligar (Super + Shift + E)",
     "on-click": "/usr/local/bin/voidbr-river-power"
   }
 }

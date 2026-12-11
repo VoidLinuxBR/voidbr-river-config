@@ -1,0 +1,14 @@
+#!/bin/sh
+# ====================================================================
+# VoidBR River - Lançador de aplicativos (fuzzel) com o texto traduzido
+# Uso: voidbr-river-fuzzel [opções do fuzzel]
+# O fuzzel.ini não tem frases: o texto de busca vem daqui, no idioma da sessão.
+# Chamado de novo com o lançador aberto, fecha o lançador.
+# ====================================================================
+# Tradução (gettext): textos em pt_BR, traduzidos por /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-river-fuzzel.mo
+export TEXTDOMAINDIR=/usr/share/locale
+export TEXTDOMAIN=voidbr-river-fuzzel
+command -v gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
+
+pkill -x fuzzel && exit 0
+exec fuzzel --placeholder "$(gettext 'Buscar aplicativos...')" "$@"

@@ -14,41 +14,49 @@ import gi
 gi.require_version("Gtk", "4.0")
 from gi.repository import Gdk, Gtk  # noqa: E402
 
+# Tradução (gettext): textos em pt_BR, traduzidos por
+# /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-river-shortcuts.mo
+# (seções e descrições já saem traduzidas; as teclas não)
+import gettext  # noqa: E402
+_ = gettext.translation("voidbr-river-shortcuts", "/usr/share/locale", fallback=True).gettext
+
 INIT = os.path.join(os.environ.get("XDG_CONFIG_HOME") or os.path.expanduser("~/.config"),
                     "river", "init")
 
 # comando do init -> (seção, descrição)
 ACOES = {
-    "spawn xfce4-terminal": ("Aplicativos", "Terminal"),
-    "spawn fuzzel": ("Aplicativos", "Abrir aplicativos (fuzzel)"),
-    "spawn thunar": ("Aplicativos", "Gerenciador de arquivos"),
-    "spawn voidbr-river-tweaks": ("Aplicativos", "VoidBR River Tweaks (ajustes)"),
-    "spawn swaync-client -t -sw": ("Aplicativos", "Central de notificações"),
-    "spawn /usr/local/bin/voidbr-river-clipboard": ("Aplicativos", "Histórico da área de transferência"),
-    "spawn /usr/local/bin/voidbr-river-screenshot regiao": ("Captura de tela", "Capturar uma área"),
-    "spawn /usr/local/bin/voidbr-river-screenshot tela": ("Captura de tela", "Capturar a tela inteira"),
-    "spawn /usr/local/bin/voidbr-river-screenshot editar": ("Captura de tela", "Capturar uma área e anotar"),
-    "focus-view next": ("Foco", "Próxima janela"),
-    "focus-view previous": ("Foco", "Janela anterior"),
-    "swap next": ("Mover e redimensionar", "Trocar com a próxima janela"),
-    "swap previous": ("Mover e redimensionar", "Trocar com a janela anterior"),
-    "send-layout-cmd rivertile main-ratio -0.05": ("Mover e redimensionar", "Diminuir a área principal"),
-    "send-layout-cmd rivertile main-ratio +0.05": ("Mover e redimensionar", "Aumentar a área principal"),
-    "move-view": ("Mover e redimensionar", "Mover a janela (arrastar)"),
-    "resize-view": ("Mover e redimensionar", "Redimensionar a janela (arrastar)"),
-    "zoom": ("Janelas", "Tornar a janela principal"),
-    "close": ("Janelas", "Fechar a janela"),
-    "toggle-float": ("Janelas", "Janela flutuante / encaixada"),
-    "toggle-fullscreen": ("Janelas", "Tela cheia"),
-    "spawn /usr/local/bin/voidbr-river-lock": ("Sistema", "Bloquear a tela"),
-    "spawn /usr/local/bin/voidbr-river-power": ("Sistema", "Menu de energia (sair, desligar…)"),
-    "spawn /usr/local/bin/voidbr-river-shortcuts": ("Sistema", "Mostrar ou ocultar este guia"),
-    "exit": ("Sistema", "Sair do River"),
+    "spawn xfce4-terminal": (_("Aplicativos"), _("Terminal")),
+    "spawn fuzzel": (_("Aplicativos"), _("Abrir aplicativos (fuzzel)")),
+    "spawn /usr/local/bin/voidbr-river-fuzzel": (_("Aplicativos"), _("Abrir aplicativos (fuzzel)")),
+    "spawn thunar": (_("Aplicativos"), _("Gerenciador de arquivos")),
+    "spawn voidbr-river-tweaks": (_("Aplicativos"), _("VoidBR River Tweaks (ajustes)")),
+    "spawn swaync-client -t -sw": (_("Aplicativos"), _("Central de notificações")),
+    "spawn /usr/local/bin/voidbr-river-clipboard": (_("Aplicativos"), _("Histórico da área de transferência")),
+    "spawn /usr/local/bin/voidbr-river-screenshot regiao": (_("Captura de tela"), _("Capturar uma área")),
+    "spawn /usr/local/bin/voidbr-river-screenshot tela": (_("Captura de tela"), _("Capturar a tela inteira")),
+    "spawn /usr/local/bin/voidbr-river-screenshot editar": (_("Captura de tela"), _("Capturar uma área e anotar")),
+    "focus-view next": (_("Foco"), _("Próxima janela")),
+    "focus-view previous": (_("Foco"), _("Janela anterior")),
+    "swap next": (_("Mover e redimensionar"), _("Trocar com a próxima janela")),
+    "swap previous": (_("Mover e redimensionar"), _("Trocar com a janela anterior")),
+    "send-layout-cmd rivertile main-ratio -0.05": (_("Mover e redimensionar"), _("Diminuir a área principal")),
+    "send-layout-cmd rivertile main-ratio +0.05": (_("Mover e redimensionar"), _("Aumentar a área principal")),
+    "move-view": (_("Mover e redimensionar"), _("Mover a janela (arrastar)")),
+    "resize-view": (_("Mover e redimensionar"), _("Redimensionar a janela (arrastar)")),
+    "zoom": (_("Janelas"), _("Tornar a janela principal")),
+    "close": (_("Janelas"), _("Fechar a janela")),
+    "toggle-float": (_("Janelas"), _("Janela flutuante / encaixada")),
+    "toggle-fullscreen": (_("Janelas"), _("Tela cheia")),
+    "spawn /usr/local/bin/voidbr-river-lock": (_("Sistema"), _("Bloquear a tela")),
+    "spawn /usr/local/bin/voidbr-river-power": (_("Sistema"), _("Menu de energia (sair, desligar…)")),
+    "spawn /usr/local/bin/voidbr-river-shortcuts": (_("Sistema"), _("Mostrar ou ocultar este guia")),
+    "exit": (_("Sistema"), _("Sair do River")),
 }
-ORDEM = ["Aplicativos", "Captura de tela", "Foco", "Mover e redimensionar", "Janelas",
-         "Tags (áreas de trabalho)", "Sistema", "Outros"]
-TECLAS = {"BTN_LEFT": "botão esquerdo", "BTN_RIGHT": "botão direito", "BTN_MIDDLE": "botão do meio",
-          "Return": "Enter", "Space": "Espaço", "slash": "/", "question": "?", "Print": "Print"}
+ORDEM = [_("Aplicativos"), _("Captura de tela"), _("Foco"), _("Mover e redimensionar"), _("Janelas"),
+         _("Tags (áreas de trabalho)"), _("Sistema"), _("Outros")]
+TECLAS = {"BTN_LEFT": _("botão esquerdo"), "BTN_RIGHT": _("botão direito"),
+          "BTN_MIDDLE": _("botão do meio"), "Return": "Enter", "Space": "Space", "slash": "/",
+          "question": "?", "Print": "Print"}
 
 CORES = {
     "background": "#1a1b26", "text": "#c0caf5", "border": "#7aa2f7", "title": "#9ece6a",
@@ -77,15 +85,15 @@ def ler_atalhos():
         tecla = TECLAS.get(tecla, tecla)
         mods = mods.replace("Super", "Mod").replace("+", " + ")
         combinacao = tecla if mods == "None" else f"{mods} + {tecla}"
-        secao, descr = ACOES.get(acao, ("Outros", acao))
+        secao, descr = ACOES.get(acao, (_("Outros"), acao))
         if (combinacao, descr) in vistos:
             continue
         vistos.add((combinacao, descr))
         secoes[secao].append((combinacao, descr))
     if "set-focused-tags" in txt:
-        secoes["Tags (áreas de trabalho)"] += [
-            ("Mod + 1…9", "Ir para a tag 1 a 9"),
-            ("Mod + Shift + 1…9", "Mandar a janela para a tag 1 a 9"),
+        secoes[_("Tags (áreas de trabalho)")] += [
+            ("Mod + 1…9", _("Ir para a tag 1 a 9")),
+            ("Mod + Shift + 1…9", _("Mandar a janela para a tag 1 a 9")),
         ]
     return [(s, linhas) for s, linhas in secoes.items() if linhas]
 
@@ -105,7 +113,7 @@ window {{ background: {c["background"]}; color: {c["text"]}; }}
 
 class Win(Gtk.ApplicationWindow):
     def __init__(self, app):
-        super().__init__(application=app, title="Atalhos do River")
+        super().__init__(application=app, title=_("Atalhos do River"))
         self.set_default_size(860, 600)
         self.set_resizable(False)
 
@@ -116,7 +124,7 @@ class Win(Gtk.ApplicationWindow):
 
         root = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=0)
         root.add_css_class("cheatsheet")
-        title = Gtk.Label(label="Atalhos do VoidBR River", xalign=0)
+        title = Gtk.Label(label=_("Atalhos do VoidBR River"), xalign=0)
         title.add_css_class("title")
         root.append(title)
 
@@ -135,23 +143,23 @@ class Win(Gtk.ApplicationWindow):
             coluna.append(self.make_section(titulo, linhas))
             soma += len(linhas) + 2
         if not secoes:
-            left.append(Gtk.Label(label=f"Nenhum atalho encontrado em {INIT}", xalign=0))
+            left.append(Gtk.Label(label=_("Nenhum atalho encontrado em %s") % INIT, xalign=0))
 
         grid.attach(left, 0, 0, 1, 1)
         grid.attach(right, 1, 0, 1, 1)
         root.append(grid)
 
-        footer = Gtk.Label(label="Mod = Super · lidos do ~/.config/river/init · "
-                                 "pressione qualquer tecla para fechar", xalign=0)
+        footer = Gtk.Label(label=_("Mod = Super · lidos do ~/.config/river/init · "
+                                   "pressione qualquer tecla para fechar"), xalign=0)
         footer.add_css_class("footer")
         root.append(footer)
         self.set_child(root)
 
         keys = Gtk.EventControllerKey()
-        keys.connect("key-pressed", lambda *_: (self.close(), True)[1])
+        keys.connect("key-pressed", lambda *_a: (self.close(), True)[1])
         self.add_controller(keys)
         click = Gtk.GestureClick()
-        click.connect("released", lambda *_: self.close())
+        click.connect("released", lambda *_a: self.close())
         self.add_controller(click)
 
     @staticmethod

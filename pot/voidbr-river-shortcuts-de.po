@@ -1,0 +1,184 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-river-shortcuts package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-river-shortcuts\n"
+"POT-Creation-Date: 2026-12-11 06:31-0400\n"
+"PO-Revision-Date: 2026-12-11 06:31-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: de <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: usr/local/bin/voidbr-river-shortcuts:28 usr/local/bin/voidbr-river-shortcuts:29 usr/local/bin/voidbr-river-shortcuts:30 usr/local/bin/voidbr-river-shortcuts:31 usr/local/bin/voidbr-river-shortcuts:32 usr/local/bin/voidbr-river-shortcuts:33 usr/local/bin/voidbr-river-shortcuts:34 usr/local/bin/voidbr-river-shortcuts:55
+msgid "Aplicativos"
+msgstr "Anwendungen"
+
+#: usr/local/bin/voidbr-river-shortcuts:28
+msgid "Terminal"
+msgstr "Terminal"
+
+#: usr/local/bin/voidbr-river-shortcuts:29 usr/local/bin/voidbr-river-shortcuts:30
+msgid "Abrir aplicativos (fuzzel)"
+msgstr "Anwendungen öffnen (fuzzel)"
+
+#: usr/local/bin/voidbr-river-shortcuts:31
+msgid "Gerenciador de arquivos"
+msgstr "Dateimanager"
+
+#: usr/local/bin/voidbr-river-shortcuts:32
+msgid "VoidBR River Tweaks (ajustes)"
+msgstr "VoidBR River Tweaks (Einstellungen)"
+
+#: usr/local/bin/voidbr-river-shortcuts:33
+msgid "Central de notificações"
+msgstr "Benachrichtigungszentrale"
+
+#: usr/local/bin/voidbr-river-shortcuts:34
+msgid "Histórico da área de transferência"
+msgstr "Verlauf der Zwischenablage"
+
+#: usr/local/bin/voidbr-river-shortcuts:35 usr/local/bin/voidbr-river-shortcuts:36 usr/local/bin/voidbr-river-shortcuts:37 usr/local/bin/voidbr-river-shortcuts:55
+msgid "Captura de tela"
+msgstr "Bildschirmfoto"
+
+#: usr/local/bin/voidbr-river-shortcuts:35
+msgid "Capturar uma área"
+msgstr "Bildschirmfoto eines Bereichs"
+
+#: usr/local/bin/voidbr-river-shortcuts:36
+msgid "Capturar a tela inteira"
+msgstr "Bildschirmfoto des ganzen Bildschirms"
+
+#: usr/local/bin/voidbr-river-shortcuts:37
+msgid "Capturar uma área e anotar"
+msgstr "Bereich aufnehmen und beschriften"
+
+#: usr/local/bin/voidbr-river-shortcuts:38 usr/local/bin/voidbr-river-shortcuts:39 usr/local/bin/voidbr-river-shortcuts:55
+msgid "Foco"
+msgstr "Fokus"
+
+#: usr/local/bin/voidbr-river-shortcuts:38
+msgid "Próxima janela"
+msgstr "Nächstes Fenster"
+
+#: usr/local/bin/voidbr-river-shortcuts:39
+msgid "Janela anterior"
+msgstr "Vorheriges Fenster"
+
+#: usr/local/bin/voidbr-river-shortcuts:40 usr/local/bin/voidbr-river-shortcuts:41 usr/local/bin/voidbr-river-shortcuts:42 usr/local/bin/voidbr-river-shortcuts:43 usr/local/bin/voidbr-river-shortcuts:44 usr/local/bin/voidbr-river-shortcuts:45 usr/local/bin/voidbr-river-shortcuts:55
+msgid "Mover e redimensionar"
+msgstr "Verschieben und Größe ändern"
+
+#: usr/local/bin/voidbr-river-shortcuts:40
+msgid "Trocar com a próxima janela"
+msgstr "Mit dem nächsten Fenster tauschen"
+
+#: usr/local/bin/voidbr-river-shortcuts:41
+msgid "Trocar com a janela anterior"
+msgstr "Mit dem vorherigen Fenster tauschen"
+
+#: usr/local/bin/voidbr-river-shortcuts:42
+msgid "Diminuir a área principal"
+msgstr "Hauptbereich verkleinern"
+
+#: usr/local/bin/voidbr-river-shortcuts:43
+msgid "Aumentar a área principal"
+msgstr "Hauptbereich vergrößern"
+
+#: usr/local/bin/voidbr-river-shortcuts:44
+msgid "Mover a janela (arrastar)"
+msgstr "Fenster verschieben (ziehen)"
+
+#: usr/local/bin/voidbr-river-shortcuts:45
+msgid "Redimensionar a janela (arrastar)"
+msgstr "Fenstergröße ändern (ziehen)"
+
+#: usr/local/bin/voidbr-river-shortcuts:46 usr/local/bin/voidbr-river-shortcuts:47 usr/local/bin/voidbr-river-shortcuts:48 usr/local/bin/voidbr-river-shortcuts:49 usr/local/bin/voidbr-river-shortcuts:55
+msgid "Janelas"
+msgstr "Fenster"
+
+#: usr/local/bin/voidbr-river-shortcuts:46
+msgid "Tornar a janela principal"
+msgstr "Zum Hauptfenster machen"
+
+#: usr/local/bin/voidbr-river-shortcuts:47
+msgid "Fechar a janela"
+msgstr "Fenster schließen"
+
+#: usr/local/bin/voidbr-river-shortcuts:48
+msgid "Janela flutuante / encaixada"
+msgstr "Fenster schwebend / gekachelt"
+
+#: usr/local/bin/voidbr-river-shortcuts:49
+msgid "Tela cheia"
+msgstr "Vollbild"
+
+#: usr/local/bin/voidbr-river-shortcuts:50 usr/local/bin/voidbr-river-shortcuts:51 usr/local/bin/voidbr-river-shortcuts:52 usr/local/bin/voidbr-river-shortcuts:53 usr/local/bin/voidbr-river-shortcuts:56
+msgid "Sistema"
+msgstr "System"
+
+#: usr/local/bin/voidbr-river-shortcuts:50
+msgid "Bloquear a tela"
+msgstr "Bildschirm sperren"
+
+#: usr/local/bin/voidbr-river-shortcuts:51
+msgid "Menu de energia (sair, desligar…)"
+msgstr "Energiemenü (abmelden, ausschalten…)"
+
+#: usr/local/bin/voidbr-river-shortcuts:52
+msgid "Mostrar ou ocultar este guia"
+msgstr "Diese Übersicht ein- oder ausblenden"
+
+#: usr/local/bin/voidbr-river-shortcuts:53
+msgid "Sair do River"
+msgstr "River beenden"
+
+#: usr/local/bin/voidbr-river-shortcuts:56 usr/local/bin/voidbr-river-shortcuts:94
+msgid "Tags (áreas de trabalho)"
+msgstr "Tags (Arbeitsflächen)"
+
+#: usr/local/bin/voidbr-river-shortcuts:56 usr/local/bin/voidbr-river-shortcuts:88
+msgid "Outros"
+msgstr "Sonstiges"
+
+#: usr/local/bin/voidbr-river-shortcuts:57
+msgid "botão esquerdo"
+msgstr "linke Maustaste"
+
+#: usr/local/bin/voidbr-river-shortcuts:57
+msgid "botão direito"
+msgstr "rechte Maustaste"
+
+#: usr/local/bin/voidbr-river-shortcuts:58
+msgid "botão do meio"
+msgstr "mittlere Maustaste"
+
+#: usr/local/bin/voidbr-river-shortcuts:95
+msgid "Ir para a tag 1 a 9"
+msgstr "Zu Tag 1 bis 9 wechseln"
+
+#: usr/local/bin/voidbr-river-shortcuts:96
+msgid "Mandar a janela para a tag 1 a 9"
+msgstr "Fenster auf Tag 1 bis 9 verschieben"
+
+#: usr/local/bin/voidbr-river-shortcuts:116
+msgid "Atalhos do River"
+msgstr "River-Tastenkürzel"
+
+#: usr/local/bin/voidbr-river-shortcuts:127
+msgid "Atalhos do VoidBR River"
+msgstr "Tastenkürzel von VoidBR River"
+
+#: usr/local/bin/voidbr-river-shortcuts:146
+#, python-format
+msgid "Nenhum atalho encontrado em %s"
+msgstr "Keine Tastenkürzel in %s gefunden"
+
+#: usr/local/bin/voidbr-river-shortcuts:152
+msgid "Mod = Super · lidos do ~/.config/river/init · pressione qualquer tecla para fechar"
+msgstr "Mod = Super · gelesen aus ~/.config/river/init · beliebige Taste zum Schließen"

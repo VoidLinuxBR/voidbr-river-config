@@ -1,0 +1,784 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-river-tweaks package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-river-tweaks\n"
+"POT-Creation-Date: 2026-12-11 06:31-0400\n"
+"PO-Revision-Date: 2026-12-11 06:31-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: zh_TW <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: usr/bin/voidbr-river-tweaks:163 usr/bin/voidbr-river-tweaks:184
+msgid "Em cima"
+msgstr "頂部"
+
+#: usr/bin/voidbr-river-tweaks:163 usr/bin/voidbr-river-tweaks:185
+msgid "Embaixo"
+msgstr "底部"
+
+#: usr/bin/voidbr-river-tweaks:164
+msgid "Ilha VoidBR (flutuante, cantos arredondados)"
+msgstr "VoidBR 懸浮島（浮動，圓角）"
+
+#: usr/bin/voidbr-river-tweaks:165
+msgid "Colada na borda (largura toda, sem cantos)"
+msgstr "貼邊（全寬，無圓角）"
+
+#: usr/bin/voidbr-river-tweaks:168
+msgid "Player de mídia"
+msgstr "媒體播放器"
+
+#: usr/bin/voidbr-river-tweaks:168
+msgid "música/vídeo tocando (some sozinho sem player)"
+msgstr "正在播放的音樂/影片（沒有播放器時自動隱藏）"
+
+#: usr/bin/voidbr-river-tweaks:169
+msgid "Volume"
+msgstr "音量"
+
+#: usr/bin/voidbr-river-tweaks:169
+msgid "clique abre o mixer, direito tira o som"
+msgstr "按一下開啟混音器，右鍵靜音"
+
+#: usr/bin/voidbr-river-tweaks:170
+msgid "Rede"
+msgstr "網路"
+
+#: usr/bin/voidbr-river-tweaks:170
+msgid "Wi-Fi ou cabo; clique abre as conexões"
+msgstr "Wi-Fi 或有線；按一下開啟連線"
+
+#: usr/bin/voidbr-river-tweaks:171
+msgid "CPU e memória"
+msgstr "CPU 和記憶體"
+
+#: usr/bin/voidbr-river-tweaks:171
+msgid "clique abre o htop"
+msgstr "按一下開啟 htop"
+
+#: usr/bin/voidbr-river-tweaks:172
+msgid "Brilho da tela"
+msgstr "螢幕亮度"
+
+#: usr/bin/voidbr-river-tweaks:172 usr/bin/voidbr-river-tweaks:173
+msgid "só aparece em notebooks"
+msgstr "僅在筆電上顯示"
+
+#: usr/bin/voidbr-river-tweaks:173
+msgid "Bateria"
+msgstr "電池"
+
+#: usr/bin/voidbr-river-tweaks:174
+msgid "Luz noturna e manter acordado"
+msgstr "夜間模式和保持喚醒"
+
+#: usr/bin/voidbr-river-tweaks:174
+msgid "dois botões"
+msgstr "兩個按鈕"
+
+#: usr/bin/voidbr-river-tweaks:175
+msgid "Bandeja do sistema"
+msgstr "系統匣"
+
+#: usr/bin/voidbr-river-tweaks:175
+msgid "ícones de rede, Bluetooth etc."
+msgstr "網路、藍牙等圖示"
+
+#: usr/bin/voidbr-river-tweaks:176
+msgid "Notificações"
+msgstr "通知"
+
+#: usr/bin/voidbr-river-tweaks:176
+msgid "sino da central (Super+N)"
+msgstr "通知中心鈴鐺（Super+N）"
+
+#: usr/bin/voidbr-river-tweaks:181
+msgid "Azul Tokyo Night"
+msgstr "Tokyo Night 藍"
+
+#: usr/bin/voidbr-river-tweaks:181
+msgid "Ciano"
+msgstr "青色"
+
+#: usr/bin/voidbr-river-tweaks:181
+msgid "Roxo"
+msgstr "紫色"
+
+#: usr/bin/voidbr-river-tweaks:182
+msgid "Verde"
+msgstr "綠色"
+
+#: usr/bin/voidbr-river-tweaks:182
+msgid "Laranja"
+msgstr "橘色"
+
+#: usr/bin/voidbr-river-tweaks:182
+msgid "Amarelo"
+msgstr "黃色"
+
+#: usr/bin/voidbr-river-tweaks:183
+msgid "Vermelho"
+msgstr "紅色"
+
+#: usr/bin/voidbr-river-tweaks:184
+msgid "À esquerda"
+msgstr "左側"
+
+#: usr/bin/voidbr-river-tweaks:184
+msgid "À direita"
+msgstr "右側"
+
+#: usr/bin/voidbr-river-tweaks:186
+msgid "Clique para focar"
+msgstr "按一下聚焦"
+
+#: usr/bin/voidbr-river-tweaks:186
+msgid "Ao passar o mouse por cima"
+msgstr "滑鼠懸停時"
+
+#: usr/bin/voidbr-river-tweaks:187
+msgid "Sempre segue o mouse"
+msgstr "始終跟隨滑鼠"
+
+#: usr/bin/voidbr-river-tweaks:188
+msgid "No topo (vira a janela principal)"
+msgstr "頂部（成為主視窗）"
+
+#: usr/bin/voidbr-river-tweaks:188
+msgid "No fim da pilha"
+msgstr "堆疊底部"
+
+#: usr/bin/voidbr-river-tweaks:189
+msgid "Preencher (corta as sobras)"
+msgstr "填滿（裁掉多餘部分）"
+
+#: usr/bin/voidbr-river-tweaks:189
+msgid "Ajustar (mostra inteira)"
+msgstr "符合（顯示完整圖片）"
+
+#: usr/bin/voidbr-river-tweaks:190
+msgid "Centralizar (tamanho original)"
+msgstr "置中（原始大小）"
+
+#: usr/bin/voidbr-river-tweaks:190
+msgid "Esticar"
+msgstr "延展"
+
+#: usr/bin/voidbr-river-tweaks:191
+msgid "Lado a lado"
+msgstr "並排"
+
+#: usr/bin/voidbr-river-tweaks:192 usr/bin/voidbr-river-tweaks:194
+msgid "Nunca"
+msgstr "永不"
+
+#: usr/bin/voidbr-river-tweaks:192
+msgid "1 minuto"
+msgstr "1 分鐘"
+
+#: usr/bin/voidbr-river-tweaks:192 usr/bin/voidbr-river-tweaks:194
+msgid "2 minutos"
+msgstr "2 分鐘"
+
+#: usr/bin/voidbr-river-tweaks:192 usr/bin/voidbr-river-tweaks:194
+msgid "5 minutos"
+msgstr "5 分鐘"
+
+#: usr/bin/voidbr-river-tweaks:193 usr/bin/voidbr-river-tweaks:194
+msgid "10 minutos"
+msgstr "10 分鐘"
+
+#: usr/bin/voidbr-river-tweaks:193 usr/bin/voidbr-river-tweaks:195
+msgid "15 minutos"
+msgstr "15 分鐘"
+
+#: usr/bin/voidbr-river-tweaks:193 usr/bin/voidbr-river-tweaks:195
+msgid "30 minutos"
+msgstr "30 分鐘"
+
+#: usr/bin/voidbr-river-tweaks:195
+msgid "1 hora"
+msgstr "1 小時"
+
+#: usr/bin/voidbr-river-tweaks:199
+msgid "Terminal"
+msgstr "終端機"
+
+#: usr/bin/voidbr-river-tweaks:200
+msgid "Fechar a janela"
+msgstr "關閉視窗"
+
+#: usr/bin/voidbr-river-tweaks:201
+msgid "Sair do River"
+msgstr "結束 River"
+
+#: usr/bin/voidbr-river-tweaks:202 usr/bin/voidbr-river-tweaks:203
+msgid "Abrir aplicativos (fuzzel)"
+msgstr "開啟應用程式（fuzzel）"
+
+#: usr/bin/voidbr-river-tweaks:204
+msgid "Gerenciador de arquivos"
+msgstr "檔案管理員"
+
+#: usr/bin/voidbr-river-tweaks:205
+msgid "Bloquear a tela"
+msgstr "鎖定螢幕"
+
+#: usr/bin/voidbr-river-tweaks:207
+msgid "Próxima janela"
+msgstr "下一個視窗"
+
+#: usr/bin/voidbr-river-tweaks:208
+msgid "Janela anterior"
+msgstr "上一個視窗"
+
+#: usr/bin/voidbr-river-tweaks:209
+msgid "Trocar com a próxima"
+msgstr "與下一個交換"
+
+#: usr/bin/voidbr-river-tweaks:210
+msgid "Trocar com a anterior"
+msgstr "與上一個交換"
+
+#: usr/bin/voidbr-river-tweaks:211
+msgid "Janela flutuante / encaixada"
+msgstr "視窗浮動 / 並排"
+
+#: usr/bin/voidbr-river-tweaks:212
+msgid "Tela cheia"
+msgstr "全螢幕"
+
+#: usr/bin/voidbr-river-tweaks:213
+msgid "Tornar a janela principal"
+msgstr "設為主視窗"
+
+#: usr/bin/voidbr-river-tweaks:214
+msgid "Menu de energia (sair, desligar…)"
+msgstr "電源選單（登出、關機…）"
+
+#: usr/bin/voidbr-river-tweaks:215
+msgid "Central de notificações"
+msgstr "通知中心"
+
+#: usr/bin/voidbr-river-tweaks:216
+msgid "Guia de atalhos"
+msgstr "快速鍵指南"
+
+#: usr/bin/voidbr-river-tweaks:217
+msgid "Capturar uma área da tela"
+msgstr "擷取螢幕區域"
+
+#: usr/bin/voidbr-river-tweaks:218
+msgid "Capturar a tela inteira"
+msgstr "擷取全螢幕"
+
+#: usr/bin/voidbr-river-tweaks:219
+msgid "Capturar uma área e anotar"
+msgstr "擷取區域並加註"
+
+#: usr/bin/voidbr-river-tweaks:220
+msgid "Histórico da área de transferência"
+msgstr "剪貼簿記錄"
+
+#: usr/bin/voidbr-river-tweaks:221
+msgid "Diminuir a área principal"
+msgstr "縮小主區域"
+
+#: usr/bin/voidbr-river-tweaks:222
+msgid "Aumentar a área principal"
+msgstr "擴大主區域"
+
+#: usr/bin/voidbr-river-tweaks:223
+msgid "Mover a janela (arrastar)"
+msgstr "移動視窗（拖曳）"
+
+#: usr/bin/voidbr-river-tweaks:224
+msgid "Redimensionar a janela (arrastar)"
+msgstr "調整視窗大小（拖曳）"
+
+#: usr/bin/voidbr-river-tweaks:346
+#, python-format
+msgid "%s não encontrado: use o Padrão VoidBR para recriar."
+msgstr "找不到 %s：請用 VoidBR 預設重新建立。"
+
+#: usr/bin/voidbr-river-tweaks:436
+msgid "botão esquerdo"
+msgstr "左鍵"
+
+#: usr/bin/voidbr-river-tweaks:436
+msgid "botão direito"
+msgstr "右鍵"
+
+#: usr/bin/voidbr-river-tweaks:437
+msgid "botão do meio"
+msgstr "中鍵"
+
+#: usr/bin/voidbr-river-tweaks:442
+msgid "Ir para a tag (área de trabalho)"
+msgstr "前往標籤（工作區）"
+
+#: usr/bin/voidbr-river-tweaks:443
+msgid "Mandar a janela para a tag"
+msgstr "將視窗傳送到標籤"
+
+#: usr/bin/voidbr-river-tweaks:563
+msgid "barra"
+msgstr "列"
+
+#: usr/bin/voidbr-river-tweaks:563
+msgid "tema e ícones"
+msgstr "主題和圖示"
+
+#: usr/bin/voidbr-river-tweaks:563
+msgid "teclado, mouse e bordas"
+msgstr "鍵盤、滑鼠和邊框"
+
+#: usr/bin/voidbr-river-tweaks:564
+msgid "janelas"
+msgstr "視窗"
+
+#: usr/bin/voidbr-river-tweaks:564
+msgid "papel de parede"
+msgstr "桌布"
+
+#: usr/bin/voidbr-river-tweaks:564
+msgid "tela de bloqueio"
+msgstr "鎖定畫面"
+
+#: usr/bin/voidbr-river-tweaks:565
+msgid "energia"
+msgstr "電源"
+
+#: usr/bin/voidbr-river-tweaks:572
+msgid "⏳ Gravando os ajustes…"
+msgstr "⏳ 正在儲存設定…"
+
+#: usr/bin/voidbr-river-tweaks:585
+#, python-format
+msgid "⏳ Aplicando: %s…"
+msgstr "⏳ 正在套用：%s…"
+
+#: usr/bin/voidbr-river-tweaks:602
+#, python-format
+msgid "⏳ Guardando os arquivos atuais em %s…"
+msgstr "⏳ 正在把目前的檔案保存到 %s…"
+
+#: usr/bin/voidbr-river-tweaks:610
+msgid "⏳ Voltando as configurações do VoidBR…"
+msgstr "⏳ 正在還原 VoidBR 設定…"
+
+#: usr/bin/voidbr-river-tweaks:624
+#, python-format
+msgid "%s não encontrado (pacote river)."
+msgstr "找不到 %s（river 套件）。"
+
+#: usr/bin/voidbr-river-tweaks:647 usr/bin/voidbr-river-tweaks:648
+#, python-format
+msgid "%s (atual)"
+msgstr "%s（目前）"
+
+#: usr/bin/voidbr-river-tweaks:676
+msgid "Diminuir a fonte (Ctrl -)"
+msgstr "縮小字型（Ctrl -）"
+
+#: usr/bin/voidbr-river-tweaks:677
+msgid "Tamanho normal (Ctrl 0)"
+msgstr "正常大小（Ctrl 0）"
+
+#: usr/bin/voidbr-river-tweaks:678
+msgid "Aumentar a fonte (Ctrl +)"
+msgstr "放大字型（Ctrl +）"
+
+#: usr/bin/voidbr-river-tweaks:686
+msgid "📝 Editar o init do River"
+msgstr "📝 編輯 River 的 init"
+
+#: usr/bin/voidbr-river-tweaks:687
+msgid "ℹ️ Sobre / Créditos"
+msgstr "ℹ️ 關於 / 致謝"
+
+#: usr/bin/voidbr-river-tweaks:714
+msgid "Barra, aparência, janelas, papel de parede, teclado, mouse e energia"
+msgstr "列、外觀、視窗、桌布、鍵盤、滑鼠和電源"
+
+#: usr/bin/voidbr-river-tweaks:723
+msgid "🧱 Barra"
+msgstr "🧱 列"
+
+#: usr/bin/voidbr-river-tweaks:724
+msgid "🎨 Aparência"
+msgstr "🎨 外觀"
+
+#: usr/bin/voidbr-river-tweaks:725
+msgid "🪟 Janelas"
+msgstr "🪟 視窗"
+
+#: usr/bin/voidbr-river-tweaks:726
+msgid "🖼️ Papel de parede"
+msgstr "🖼️ 桌布"
+
+#: usr/bin/voidbr-river-tweaks:727
+msgid "⌨️ Teclado, mouse e atalhos"
+msgstr "⌨️ 鍵盤、滑鼠和快速鍵"
+
+#: usr/bin/voidbr-river-tweaks:728
+msgid "🔋 Energia"
+msgstr "🔋 電源"
+
+#: usr/bin/voidbr-river-tweaks:740
+msgid "🌐 Idioma e região"
+msgstr "🌐 語言和地區"
+
+#: usr/bin/voidbr-river-tweaks:744
+#, python-format
+msgid "aba Idioma e região desligada: %s"
+msgstr "「語言和地區」分頁已關閉：%s"
+
+#: usr/bin/voidbr-river-tweaks:756
+msgid "🔐 Tela de login"
+msgstr "🔐 登入畫面"
+
+#: usr/bin/voidbr-river-tweaks:761
+#, python-format
+msgid "aba Tela de login desligada: %s"
+msgstr "登入畫面分頁已停用：%s"
+
+#: usr/bin/voidbr-river-tweaks:771
+msgid "🔵 Padrão River"
+msgstr "🔵 River 預設"
+
+#: usr/bin/voidbr-river-tweaks:772
+msgid "Volta ao River original: o init de exemplo do pacote river, sem barra, papel de parede nem nada do VoidBR."
+msgstr "還原原版 River：river 套件的範例 init，沒有列、桌布或任何 VoidBR 的內容。"
+
+#: usr/bin/voidbr-river-tweaks:776
+msgid "↩️ Padrão VoidBR"
+msgstr "↩️ VoidBR 預設"
+
+#: usr/bin/voidbr-river-tweaks:777
+msgid "Volta ao visual VoidBR completo: barra em ilha, cores Tokyo Night, atalhos e papel de parede."
+msgstr "還原完整的 VoidBR 外觀：島式列、Tokyo Night 配色、快速鍵和桌布。"
+
+#: usr/bin/voidbr-river-tweaks:782
+msgid "✅ Aplicar"
+msgstr "✅ 套用"
+
+#: usr/bin/voidbr-river-tweaks:863
+msgid "Barra (Waybar)"
+msgstr "列（Waybar）"
+
+#: usr/bin/voidbr-river-tweaks:864
+msgid "Estilo"
+msgstr "樣式"
+
+#: usr/bin/voidbr-river-tweaks:865
+msgid "Ilha VoidBR: flutua 4 px longe da borda, com cantos arredondados."
+msgstr "VoidBR 島：離邊緣 4 px 懸浮，圓角。"
+
+#: usr/bin/voidbr-river-tweaks:867
+msgid "Posição na tela"
+msgstr "螢幕位置"
+
+#: usr/bin/voidbr-river-tweaks:868
+msgid "Altura"
+msgstr "高度"
+
+#: usr/bin/voidbr-river-tweaks:869
+msgid "Módulos da direita"
+msgstr "右側模組"
+
+#: usr/bin/voidbr-river-tweaks:873
+msgid "O menu VoidBR, as tags, o relógio e o botão de desligar ficam sempre."
+msgstr "VoidBR 選單、標籤、時鐘和電源按鈕始終保留。"
+
+#: usr/bin/voidbr-river-tweaks:877
+msgid "Tema"
+msgstr "主題"
+
+#: usr/bin/voidbr-river-tweaks:879
+msgid "Tema GTK"
+msgstr "GTK 主題"
+
+#: usr/bin/voidbr-river-tweaks:880
+msgid "Visual dos apps GTK (Firefox, Thunar, este app…) e da tela de bloqueio."
+msgstr "GTK 應用程式（Firefox、Thunar、本程式…）和鎖定畫面的外觀。"
+
+#: usr/bin/voidbr-river-tweaks:883
+msgid "Ícones"
+msgstr "圖示"
+
+#: usr/bin/voidbr-river-tweaks:884
+msgid "Ícones dos apps e do lançador (fuzzel)."
+msgstr "應用程式和啟動器（fuzzel）的圖示。"
+
+#: usr/bin/voidbr-river-tweaks:886
+msgid "Cursor"
+msgstr "游標"
+
+#: usr/bin/voidbr-river-tweaks:887
+msgid "Tamanho do cursor"
+msgstr "游標大小"
+
+#: usr/bin/voidbr-river-tweaks:888
+msgid "Bordas das janelas"
+msgstr "視窗邊框"
+
+#: usr/bin/voidbr-river-tweaks:889
+msgid "Cor de destaque"
+msgstr "強調色"
+
+#: usr/bin/voidbr-river-tweaks:890
+msgid "Borda da janela em foco e tag atual na barra."
+msgstr "目前視窗的邊框和列上的目前標籤。"
+
+#: usr/bin/voidbr-river-tweaks:891
+msgid "Largura da borda"
+msgstr "邊框寬度"
+
+#: usr/bin/voidbr-river-tweaks:895
+msgid "Arrumação (rivertile)"
+msgstr "版面配置（rivertile）"
+
+#: usr/bin/voidbr-river-tweaks:896
+msgid "Área principal"
+msgstr "主區域"
+
+#: usr/bin/voidbr-river-tweaks:897
+msgid "Onde fica a janela principal; as outras se dividem no resto."
+msgstr "主視窗的位置；其他視窗分享剩餘空間。"
+
+#: usr/bin/voidbr-river-tweaks:899
+msgid "Tamanho da área principal"
+msgstr "主區域大小"
+
+#: usr/bin/voidbr-river-tweaks:900
+msgid "Super+Alt+H / Super+Alt+L mudam na hora, sem gravar."
+msgstr "Super+Alt+H / Super+Alt+L 立即變更，不儲存。"
+
+#: usr/bin/voidbr-river-tweaks:901
+msgid "Espaço entre as janelas"
+msgstr "視窗間距"
+
+#: usr/bin/voidbr-river-tweaks:902
+msgid "Comportamento"
+msgstr "行為"
+
+#: usr/bin/voidbr-river-tweaks:903
+msgid "Foco"
+msgstr "焦點"
+
+#: usr/bin/voidbr-river-tweaks:904
+msgid "Janelas novas entram"
+msgstr "新視窗位置"
+
+#: usr/bin/voidbr-river-tweaks:908
+msgid "Papel de parede"
+msgstr "桌布"
+
+#: usr/bin/voidbr-river-tweaks:910
+msgid "Imagem"
+msgstr "圖片"
+
+#: usr/bin/voidbr-river-tweaks:911
+#, python-format
+msgid "Imagens de %s (voidbr-wallpapers)."
+msgstr "來自 %s 的圖片（voidbr-wallpapers）。"
+
+#: usr/bin/voidbr-river-tweaks:912
+msgid "📂 Escolher outra imagem…"
+msgstr "📂 選擇其他圖片…"
+
+#: usr/bin/voidbr-river-tweaks:916
+msgid "Modo"
+msgstr "模式"
+
+#: usr/bin/voidbr-river-tweaks:917
+msgid "Usar também na tela de bloqueio"
+msgstr "也用於鎖定畫面"
+
+#: usr/bin/voidbr-river-tweaks:918
+msgid "Desligado: a tela de bloqueio fica só com a cor de fundo."
+msgstr "關閉：鎖定畫面只顯示背景色。"
+
+#: usr/bin/voidbr-river-tweaks:923
+msgid "Teclado"
+msgstr "鍵盤"
+
+#: usr/bin/voidbr-river-tweaks:924
+msgid "ℹ️ O layout do teclado é o do sistema, o mesmo do terminal e da tela de login: troque na aba 🌐 Idioma e região."
+msgstr "ℹ️ 鍵盤配置使用系統設定，與終端機和登入畫面相同：請在 🌐 語言和地區 分頁中變更。"
+
+#: usr/bin/voidbr-river-tweaks:926
+msgid "Atraso para repetir a tecla"
+msgstr "按鍵重複延遲"
+
+#: usr/bin/voidbr-river-tweaks:927
+msgid "Velocidade da repetição"
+msgstr "重複速度"
+
+#: usr/bin/voidbr-river-tweaks:928
+msgid "Mouse e touchpad"
+msgstr "滑鼠和觸控板"
+
+#: usr/bin/voidbr-river-tweaks:929
+msgid "Tocar para clicar"
+msgstr "輕觸點按"
+
+#: usr/bin/voidbr-river-tweaks:929
+msgid "Só para touchpads."
+msgstr "僅限觸控板。"
+
+#: usr/bin/voidbr-river-tweaks:930
+msgid "Rolagem natural"
+msgstr "自然捲動"
+
+#: usr/bin/voidbr-river-tweaks:930
+msgid "Rolagem invertida, como no celular."
+msgstr "反向捲動，像手機一樣。"
+
+#: usr/bin/voidbr-river-tweaks:931
+msgid "Velocidade do ponteiro"
+msgstr "指標速度"
+
+#: usr/bin/voidbr-river-tweaks:932
+msgid "0 é o normal do libinput."
+msgstr "0 是 libinput 的預設值。"
+
+#: usr/bin/voidbr-river-tweaks:933
+msgid "Atalhos (do ~/.config/river/init)"
+msgstr "快速鍵（來自 ~/.config/river/init）"
+
+#: usr/bin/voidbr-river-tweaks:939
+msgid "Inatividade"
+msgstr "閒置"
+
+#: usr/bin/voidbr-river-tweaks:940
+msgid "Bloquear a tela depois de"
+msgstr "鎖定畫面的等待時間"
+
+#: usr/bin/voidbr-river-tweaks:941
+msgid "A tela bloqueia também antes de suspender e por Super+L."
+msgstr "暫停前和按 Super+L 時也會鎖定畫面。"
+
+#: usr/bin/voidbr-river-tweaks:942
+msgid "Apagar a tela depois de"
+msgstr "關閉螢幕的等待時間"
+
+#: usr/bin/voidbr-river-tweaks:943
+msgid "O botão ☕ (manter acordado) da barra pausa os dois enquanto estiver ligado."
+msgstr "列上的 ☕ 按鈕（保持喚醒）開啟時，兩者都會暫停。"
+
+#: usr/bin/voidbr-river-tweaks:961
+msgid "Para mudar atalhos: menu ☰ → Editar o init do River. Valem no próximo login."
+msgstr "修改快速鍵：選單 ☰ → 編輯 River 的 init。下次登入時生效。"
+
+#: usr/bin/voidbr-river-tweaks:1031
+msgid "✔ Pronto."
+msgstr "✔ 完成。"
+
+#: usr/bin/voidbr-river-tweaks:1032
+msgid "✔ Pronto — o River não está rodando: as mudanças valem no próximo login."
+msgstr "✔ 完成 — River 未執行：變更將在下次登入時生效。"
+
+#: usr/bin/voidbr-river-tweaks:1062
+msgid "ℹ️ Nada mudou."
+msgstr "ℹ️ 沒有任何變更。"
+
+#: usr/bin/voidbr-river-tweaks:1066
+#, python-format
+msgid "✅ Aplicado: %s."
+msgstr "✅ 已套用：%s。"
+
+#: usr/bin/voidbr-river-tweaks:1068
+#, python-format
+msgid "✅ Aplicado: %s. Vale no próximo login."
+msgstr "✅ 已套用：%s。下次登入時生效。"
+
+#: usr/bin/voidbr-river-tweaks:1073
+msgid "Restaurar o padrão VoidBR?"
+msgstr "還原 VoidBR 預設？"
+
+#: usr/bin/voidbr-river-tweaks:1074
+msgid "Barra, atalhos, cores, papel de parede, tela de bloqueio e menus voltam ao padrão do VoidBR, e na hora. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "列、快速鍵、顏色、桌布、鎖定畫面和選單立即還原為 VoidBR 預設。目前的檔案保存在 ~/.voidbr-skel-backup-<日期>。"
+
+#: usr/bin/voidbr-river-tweaks:1078
+msgid "Voltar ao River original?"
+msgstr "還原原版 River？"
+
+#: usr/bin/voidbr-river-tweaks:1079
+msgid "O init vira o exemplo do pacote river: sem barra, sem papel de parede, sem bloqueio de tela e com os atalhos originais (Super+Shift+Enter abre o terminal). Vale no próximo login. Para voltar, rode voidbr-river-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "init 將變為 river 套件的範例：沒有列、桌布和畫面鎖定，使用原始快速鍵（Super+Shift+Enter 開啟終端機）。下次登入時生效。要還原，請在終端機執行 voidbr-river-tweaks --padrao-voidbr。目前的檔案保存在 ~/.voidbr-skel-backup-<日期>。"
+
+#: usr/bin/voidbr-river-tweaks:1084
+msgid "Cancelar"
+msgstr "取消"
+
+#: usr/bin/voidbr-river-tweaks:1084
+msgid "Restaurar"
+msgstr "還原"
+
+#: usr/bin/voidbr-river-tweaks:1111
+msgid "River original"
+msgstr "原版 River"
+
+#: usr/bin/voidbr-river-tweaks:1114
+#, python-format
+msgid "✅ Padrão %s restaurado e aplicado. Backup em %s."
+msgstr "✅ 已還原並套用 %s 預設。備份在 %s。"
+
+#: usr/bin/voidbr-river-tweaks:1116
+#, python-format
+msgid "✅ Padrão %s restaurado; vale no próximo login. Backup em %s."
+msgstr "✅ 已還原 %s 預設；下次登入時生效。備份在 %s。"
+
+#: usr/bin/voidbr-river-tweaks:1121
+msgid "Imagem do papel de parede"
+msgstr "桌布圖片"
+
+#: usr/bin/voidbr-river-tweaks:1123
+msgid "Imagens"
+msgstr "圖片"
+
+#: usr/bin/voidbr-river-tweaks:1146
+msgid "ℹ️ Init aberto no editor. Os atalhos novos valem no próximo login."
+msgstr "ℹ️ 已在編輯器中開啟 init。新快速鍵下次登入時生效。"
+
+#: usr/bin/voidbr-river-tweaks:1148
+#, python-format
+msgid "⚠️ Não consegui abrir o editor: %s"
+msgstr "⚠️ 無法開啟編輯器：%s"
+
+#: usr/bin/voidbr-river-tweaks:1184
+msgid ""
+"Ajustes do River do VoidBR:\n"
+"barra, aparência, janelas, papel de parede,\n"
+"teclado, mouse e energia."
+msgstr ""
+"VoidBR 的 River 設定：\n"
+"列、外觀、視窗、桌布、\n"
+"鍵盤、滑鼠和電源。"
+
+#: usr/bin/voidbr-river-tweaks:1213
+msgid ""
+"Uso: voidbr-river-tweaks [--aba barra|aparencia|janelas|papel|teclado|energia|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-river]"
+msgstr ""
+"用法：voidbr-river-tweaks [--aba barra|aparencia|janelas|papel|teclado|energia|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-river]"
+
+#: usr/bin/voidbr-river-tweaks:1220
+#, python-format
+msgid "Padrão %s restaurado. Backup em %s"
+msgstr "已還原 %s 預設。備份在 %s"
+
+#: usr/bin/voidbr-river-tweaks:1222
+#, python-format
+msgid "Padrão %s restaurado. Backup em %s (vale no próximo login)"
+msgstr "已還原 %s 預設。備份在 %s（下次登入時生效）"

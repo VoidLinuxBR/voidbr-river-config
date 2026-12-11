@@ -1,0 +1,28 @@
+#!/bin/sh
+# ====================================================================
+# VoidBR River - Dicas (tooltips) traduzidas dos botões da Waybar
+# Uso: voidbr-river-waybar-tip <menu|power>
+# No ~/.config/waybar/config:
+#   "exec": "voidbr-river-waybar-tip menu", "return-type": "json", "interval": "once"
+# O ícone continua no "format" do módulo; daqui sai só a dica.
+# ====================================================================
+# Tradução (gettext): textos em pt_BR, traduzidos por /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-river-waybar-tip.mo
+export TEXTDOMAINDIR=/usr/share/locale
+export TEXTDOMAIN=voidbr-river-waybar-tip
+command -v gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
+
+# escapa texto para dentro de uma string JSON (\ e ")
+json_esc() { printf '%s' "$1" | sed -e 's/\\/\\\\/g' -e 's/"/\\"/g'; }
+
+case "$1" in
+menu) tip="$(gettext 'Clique: aplicativos') (Super + D)\\n$(gettext 'Direito: VoidBR River Tweaks') (Super + F1)" ;;
+power) tip="$(json_esc "$(gettext 'Bloquear, sair, suspender, reiniciar ou desligar')") (Super + Shift + E)" ;;
+*)
+	printf '%s voidbr-river-waybar-tip <menu|power>\n' "$(gettext 'Sintaxe:')" >&2
+	exit 1
+	;;
+esac
+
+# "text" não pode ser vazio (a Waybar esconde o módulo); o que aparece
+# na barra é o "format" do módulo, que não usa {}
+printf '{"text": "%s", "tooltip": "%s"}\n' "$1" "$tip"

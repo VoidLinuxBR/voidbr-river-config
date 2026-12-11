@@ -1,0 +1,779 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-river-tweaks package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-river-tweaks\n"
+"POT-Creation-Date: 2026-12-11 06:31-0400\n"
+"PO-Revision-Date: 2026-12-11 06:31-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: none\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: usr/bin/voidbr-river-tweaks:163 usr/bin/voidbr-river-tweaks:184
+msgid "Em cima"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:163 usr/bin/voidbr-river-tweaks:185
+msgid "Embaixo"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:164
+msgid "Ilha VoidBR (flutuante, cantos arredondados)"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:165
+msgid "Colada na borda (largura toda, sem cantos)"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:168
+msgid "Player de mídia"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:168
+msgid "música/vídeo tocando (some sozinho sem player)"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:169
+msgid "Volume"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:169
+msgid "clique abre o mixer, direito tira o som"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:170
+msgid "Rede"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:170
+msgid "Wi-Fi ou cabo; clique abre as conexões"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:171
+msgid "CPU e memória"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:171
+msgid "clique abre o htop"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:172
+msgid "Brilho da tela"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:172 usr/bin/voidbr-river-tweaks:173
+msgid "só aparece em notebooks"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:173
+msgid "Bateria"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:174
+msgid "Luz noturna e manter acordado"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:174
+msgid "dois botões"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:175
+msgid "Bandeja do sistema"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:175
+msgid "ícones de rede, Bluetooth etc."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:176
+msgid "Notificações"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:176
+msgid "sino da central (Super+N)"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:181
+msgid "Azul Tokyo Night"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:181
+msgid "Ciano"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:181
+msgid "Roxo"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:182
+msgid "Verde"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:182
+msgid "Laranja"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:182
+msgid "Amarelo"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:183
+msgid "Vermelho"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:184
+msgid "À esquerda"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:184
+msgid "À direita"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:186
+msgid "Clique para focar"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:186
+msgid "Ao passar o mouse por cima"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:187
+msgid "Sempre segue o mouse"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:188
+msgid "No topo (vira a janela principal)"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:188
+msgid "No fim da pilha"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:189
+msgid "Preencher (corta as sobras)"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:189
+msgid "Ajustar (mostra inteira)"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:190
+msgid "Centralizar (tamanho original)"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:190
+msgid "Esticar"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:191
+msgid "Lado a lado"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:192 usr/bin/voidbr-river-tweaks:194
+msgid "Nunca"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:192
+msgid "1 minuto"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:192 usr/bin/voidbr-river-tweaks:194
+msgid "2 minutos"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:192 usr/bin/voidbr-river-tweaks:194
+msgid "5 minutos"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:193 usr/bin/voidbr-river-tweaks:194
+msgid "10 minutos"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:193 usr/bin/voidbr-river-tweaks:195
+msgid "15 minutos"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:193 usr/bin/voidbr-river-tweaks:195
+msgid "30 minutos"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:195
+msgid "1 hora"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:199
+msgid "Terminal"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:200
+msgid "Fechar a janela"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:201
+msgid "Sair do River"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:202 usr/bin/voidbr-river-tweaks:203
+msgid "Abrir aplicativos (fuzzel)"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:204
+msgid "Gerenciador de arquivos"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:205
+msgid "Bloquear a tela"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:207
+msgid "Próxima janela"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:208
+msgid "Janela anterior"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:209
+msgid "Trocar com a próxima"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:210
+msgid "Trocar com a anterior"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:211
+msgid "Janela flutuante / encaixada"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:212
+msgid "Tela cheia"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:213
+msgid "Tornar a janela principal"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:214
+msgid "Menu de energia (sair, desligar…)"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:215
+msgid "Central de notificações"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:216
+msgid "Guia de atalhos"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:217
+msgid "Capturar uma área da tela"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:218
+msgid "Capturar a tela inteira"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:219
+msgid "Capturar uma área e anotar"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:220
+msgid "Histórico da área de transferência"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:221
+msgid "Diminuir a área principal"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:222
+msgid "Aumentar a área principal"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:223
+msgid "Mover a janela (arrastar)"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:224
+msgid "Redimensionar a janela (arrastar)"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:346
+#, python-format
+msgid "%s não encontrado: use o Padrão VoidBR para recriar."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:436
+msgid "botão esquerdo"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:436
+msgid "botão direito"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:437
+msgid "botão do meio"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:442
+msgid "Ir para a tag (área de trabalho)"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:443
+msgid "Mandar a janela para a tag"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:563
+msgid "barra"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:563
+msgid "tema e ícones"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:563
+msgid "teclado, mouse e bordas"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:564
+msgid "janelas"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:564
+msgid "papel de parede"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:564
+msgid "tela de bloqueio"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:565
+msgid "energia"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:572
+msgid "⏳ Gravando os ajustes…"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:585
+#, python-format
+msgid "⏳ Aplicando: %s…"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:602
+#, python-format
+msgid "⏳ Guardando os arquivos atuais em %s…"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:610
+msgid "⏳ Voltando as configurações do VoidBR…"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:624
+#, python-format
+msgid "%s não encontrado (pacote river)."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:647 usr/bin/voidbr-river-tweaks:648
+#, python-format
+msgid "%s (atual)"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:676
+msgid "Diminuir a fonte (Ctrl -)"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:677
+msgid "Tamanho normal (Ctrl 0)"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:678
+msgid "Aumentar a fonte (Ctrl +)"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:686
+msgid "📝 Editar o init do River"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:687
+msgid "ℹ️ Sobre / Créditos"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:714
+msgid "Barra, aparência, janelas, papel de parede, teclado, mouse e energia"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:723
+msgid "🧱 Barra"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:724
+msgid "🎨 Aparência"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:725
+msgid "🪟 Janelas"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:726
+msgid "🖼️ Papel de parede"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:727
+msgid "⌨️ Teclado, mouse e atalhos"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:728
+msgid "🔋 Energia"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:740
+msgid "🌐 Idioma e região"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:744
+#, python-format
+msgid "aba Idioma e região desligada: %s"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:756
+msgid "🔐 Tela de login"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:761
+#, python-format
+msgid "aba Tela de login desligada: %s"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:771
+msgid "🔵 Padrão River"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:772
+msgid "Volta ao River original: o init de exemplo do pacote river, sem barra, papel de parede nem nada do VoidBR."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:776
+msgid "↩️ Padrão VoidBR"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:777
+msgid "Volta ao visual VoidBR completo: barra em ilha, cores Tokyo Night, atalhos e papel de parede."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:782
+msgid "✅ Aplicar"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:863
+msgid "Barra (Waybar)"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:864
+msgid "Estilo"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:865
+msgid "Ilha VoidBR: flutua 4 px longe da borda, com cantos arredondados."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:867
+msgid "Posição na tela"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:868
+msgid "Altura"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:869
+msgid "Módulos da direita"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:873
+msgid "O menu VoidBR, as tags, o relógio e o botão de desligar ficam sempre."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:877
+msgid "Tema"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:879
+msgid "Tema GTK"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:880
+msgid "Visual dos apps GTK (Firefox, Thunar, este app…) e da tela de bloqueio."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:883
+msgid "Ícones"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:884
+msgid "Ícones dos apps e do lançador (fuzzel)."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:886
+msgid "Cursor"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:887
+msgid "Tamanho do cursor"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:888
+msgid "Bordas das janelas"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:889
+msgid "Cor de destaque"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:890
+msgid "Borda da janela em foco e tag atual na barra."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:891
+msgid "Largura da borda"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:895
+msgid "Arrumação (rivertile)"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:896
+msgid "Área principal"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:897
+msgid "Onde fica a janela principal; as outras se dividem no resto."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:899
+msgid "Tamanho da área principal"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:900
+msgid "Super+Alt+H / Super+Alt+L mudam na hora, sem gravar."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:901
+msgid "Espaço entre as janelas"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:902
+msgid "Comportamento"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:903
+msgid "Foco"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:904
+msgid "Janelas novas entram"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:908
+msgid "Papel de parede"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:910
+msgid "Imagem"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:911
+#, python-format
+msgid "Imagens de %s (voidbr-wallpapers)."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:912
+msgid "📂 Escolher outra imagem…"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:916
+msgid "Modo"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:917
+msgid "Usar também na tela de bloqueio"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:918
+msgid "Desligado: a tela de bloqueio fica só com a cor de fundo."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:923
+msgid "Teclado"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:924
+msgid "ℹ️ O layout do teclado é o do sistema, o mesmo do terminal e da tela de login: troque na aba 🌐 Idioma e região."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:926
+msgid "Atraso para repetir a tecla"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:927
+msgid "Velocidade da repetição"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:928
+msgid "Mouse e touchpad"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:929
+msgid "Tocar para clicar"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:929
+msgid "Só para touchpads."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:930
+msgid "Rolagem natural"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:930
+msgid "Rolagem invertida, como no celular."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:931
+msgid "Velocidade do ponteiro"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:932
+msgid "0 é o normal do libinput."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:933
+msgid "Atalhos (do ~/.config/river/init)"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:939
+msgid "Inatividade"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:940
+msgid "Bloquear a tela depois de"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:941
+msgid "A tela bloqueia também antes de suspender e por Super+L."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:942
+msgid "Apagar a tela depois de"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:943
+msgid "O botão ☕ (manter acordado) da barra pausa os dois enquanto estiver ligado."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:961
+msgid "Para mudar atalhos: menu ☰ → Editar o init do River. Valem no próximo login."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:1031
+msgid "✔ Pronto."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:1032
+msgid "✔ Pronto — o River não está rodando: as mudanças valem no próximo login."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:1062
+msgid "ℹ️ Nada mudou."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:1066
+#, python-format
+msgid "✅ Aplicado: %s."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:1068
+#, python-format
+msgid "✅ Aplicado: %s. Vale no próximo login."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:1073
+msgid "Restaurar o padrão VoidBR?"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:1074
+msgid "Barra, atalhos, cores, papel de parede, tela de bloqueio e menus voltam ao padrão do VoidBR, e na hora. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:1078
+msgid "Voltar ao River original?"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:1079
+msgid "O init vira o exemplo do pacote river: sem barra, sem papel de parede, sem bloqueio de tela e com os atalhos originais (Super+Shift+Enter abre o terminal). Vale no próximo login. Para voltar, rode voidbr-river-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:1084
+msgid "Cancelar"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:1084
+msgid "Restaurar"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:1111
+msgid "River original"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:1114
+#, python-format
+msgid "✅ Padrão %s restaurado e aplicado. Backup em %s."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:1116
+#, python-format
+msgid "✅ Padrão %s restaurado; vale no próximo login. Backup em %s."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:1121
+msgid "Imagem do papel de parede"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:1123
+msgid "Imagens"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:1146
+msgid "ℹ️ Init aberto no editor. Os atalhos novos valem no próximo login."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:1148
+#, python-format
+msgid "⚠️ Não consegui abrir o editor: %s"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:1184
+msgid ""
+"Ajustes do River do VoidBR:\n"
+"barra, aparência, janelas, papel de parede,\n"
+"teclado, mouse e energia."
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:1213
+msgid ""
+"Uso: voidbr-river-tweaks [--aba barra|aparencia|janelas|papel|teclado|energia|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-river]"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:1220
+#, python-format
+msgid "Padrão %s restaurado. Backup em %s"
+msgstr ""
+
+#: usr/bin/voidbr-river-tweaks:1222
+#, python-format
+msgid "Padrão %s restaurado. Backup em %s (vale no próximo login)"
+msgstr ""

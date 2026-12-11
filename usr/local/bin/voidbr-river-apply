@@ -121,7 +121,11 @@ tudo)
 	aplicar_barra
 	;;
 *)
-	echo "Uso: $0 river|layout|papel|inatividade|barra|tudo|args"
+	# tradução só aqui (domínio voidbr-river-apply): o resto do script não
+	# mostra texto e não deve passar TEXTDOMAIN para os programas que inicia
+	command -v gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
+	# shellcheck disable=SC2059
+	printf "$(TEXTDOMAINDIR=/usr/share/locale TEXTDOMAIN=voidbr-river-apply gettext 'Uso: %s river|layout|papel|inatividade|barra|tudo|args')\n" "$0" >&2
 	exit 1
 	;;
 esac

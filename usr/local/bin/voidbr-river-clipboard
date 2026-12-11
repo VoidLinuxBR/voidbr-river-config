@@ -1,5 +1,9 @@
 #!/bin/sh
 # ====================================================================
+# Tradução (gettext): textos em pt_BR, traduzidos por /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-river-clipboard.mo
+export TEXTDOMAINDIR=/usr/share/locale
+export TEXTDOMAIN=voidbr-river-clipboard
+command -v gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
 # VoidBR River - Histórico da área de transferência (cliphist + fuzzel)
 # Uso: voidbr-river-clipboard           -> escolhe um item e copia (Super+V)
 #      voidbr-river-clipboard limpar    -> apaga o histórico
@@ -8,11 +12,11 @@
 case "$1" in
 limpar)
 	cliphist wipe
-	command -v notify-send >/dev/null && notify-send "Área de transferência" "Histórico apagado"
+	command -v notify-send >/dev/null && notify-send "$(gettext 'Área de transferência')" "$(gettext 'Histórico apagado')"
 	;;
 *)
 	pkill -x fuzzel && exit 0
-	escolha="$(cliphist list | fuzzel --dmenu --prompt '󰅌  ' --placeholder 'Histórico da área de transferência...' --width 60)" || exit 0
+	escolha="$(cliphist list | fuzzel --dmenu --prompt '󰅌  ' --placeholder "$(gettext 'Histórico da área de transferência...')" --width 60)" || exit 0
 	[ -n "$escolha" ] && printf '%s' "$escolha" | cliphist decode | wl-copy
 	;;
 esac

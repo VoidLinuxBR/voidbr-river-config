@@ -1,17 +1,21 @@
 #!/bin/sh
 # ====================================================================
+# Tradução (gettext): textos em pt_BR, traduzidos por /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-river-screenshot.mo
+export TEXTDOMAINDIR=/usr/share/locale
+export TEXTDOMAIN=voidbr-river-screenshot
+command -v gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
 # VoidBR River - Captura de tela (grim + slurp + swappy)
 # Uso: voidbr-river-screenshot regiao   -> escolhe a área com o mouse (Print)
 #      voidbr-river-screenshot tela     -> tela inteira (Shift+Print)
 #      voidbr-river-screenshot editar   -> área + editor para anotar (Super+Print)
-# Salva em ~/Imagens/Capturas (pasta de imagens do xdg-user-dirs) e copia
-# para a área de transferência.
+# Salva na pasta de imagens do usuário (xdg-user-dirs, no idioma dele), em
+# "Capturas de tela", e copia para a área de transferência.
 # ====================================================================
 pasta="$(xdg-user-dir PICTURES 2>/dev/null)"
-[ -n "$pasta" ] && [ "$pasta" != "$HOME" ] || pasta="$HOME/Imagens"
-pasta="$pasta/Capturas"
+[ -n "$pasta" ] && [ "$pasta" != "$HOME" ] || pasta="$HOME/$(gettext 'Imagens')"
+pasta="$pasta/$(gettext 'Capturas de tela')"
 mkdir -p "$pasta"
-arquivo="$pasta/Captura_$(date +%Y-%m-%d_%H-%M-%S).png"
+arquivo="$pasta/$(gettext 'Captura')_$(date +%Y-%m-%d_%H-%M-%S).png"
 
 avisar() { # avisar <título> <texto> [imagem]
 	command -v notify-send >/dev/null &&
@@ -32,10 +36,11 @@ tela)
 	grim "$arquivo" || exit 1
 	;;
 *)
-	echo "Uso: $0 regiao|tela|editar"
+	echo "$(gettext 'Uso:') $0 regiao|tela|editar"
 	exit 1
 	;;
 esac
 
 command -v wl-copy >/dev/null && wl-copy --type image/png <"$arquivo"
-avisar "Captura salva" "${arquivo#"$HOME"/} (copiada para a área de transferência)" "$arquivo"
+tpl="$(gettext '%s (copiada para a área de transferência)')"
+avisar "$(gettext 'Captura salva')" "$(printf "$tpl" "${arquivo#"$HOME"/}")" "$arquivo"

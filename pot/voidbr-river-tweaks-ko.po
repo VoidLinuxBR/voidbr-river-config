@@ -1,0 +1,784 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-river-tweaks package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-river-tweaks\n"
+"POT-Creation-Date: 2026-12-11 06:31-0400\n"
+"PO-Revision-Date: 2026-12-11 06:31-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: usr/bin/voidbr-river-tweaks:163 usr/bin/voidbr-river-tweaks:184
+msgid "Em cima"
+msgstr "위"
+
+#: usr/bin/voidbr-river-tweaks:163 usr/bin/voidbr-river-tweaks:185
+msgid "Embaixo"
+msgstr "아래"
+
+#: usr/bin/voidbr-river-tweaks:164
+msgid "Ilha VoidBR (flutuante, cantos arredondados)"
+msgstr "VoidBR 아일랜드 (떠 있는 형태, 둥근 모서리)"
+
+#: usr/bin/voidbr-river-tweaks:165
+msgid "Colada na borda (largura toda, sem cantos)"
+msgstr "가장자리에 붙임 (전체 너비, 모서리 없음)"
+
+#: usr/bin/voidbr-river-tweaks:168
+msgid "Player de mídia"
+msgstr "미디어 플레이어"
+
+#: usr/bin/voidbr-river-tweaks:168
+msgid "música/vídeo tocando (some sozinho sem player)"
+msgstr "재생 중인 음악/동영상 (플레이어가 없으면 자동으로 숨김)"
+
+#: usr/bin/voidbr-river-tweaks:169
+msgid "Volume"
+msgstr "볼륨"
+
+#: usr/bin/voidbr-river-tweaks:169
+msgid "clique abre o mixer, direito tira o som"
+msgstr "클릭하면 믹서, 오른쪽 클릭은 음소거"
+
+#: usr/bin/voidbr-river-tweaks:170
+msgid "Rede"
+msgstr "네트워크"
+
+#: usr/bin/voidbr-river-tweaks:170
+msgid "Wi-Fi ou cabo; clique abre as conexões"
+msgstr "Wi-Fi 또는 유선; 클릭하면 연결 설정"
+
+#: usr/bin/voidbr-river-tweaks:171
+msgid "CPU e memória"
+msgstr "CPU와 메모리"
+
+#: usr/bin/voidbr-river-tweaks:171
+msgid "clique abre o htop"
+msgstr "클릭하면 htop"
+
+#: usr/bin/voidbr-river-tweaks:172
+msgid "Brilho da tela"
+msgstr "화면 밝기"
+
+#: usr/bin/voidbr-river-tweaks:172 usr/bin/voidbr-river-tweaks:173
+msgid "só aparece em notebooks"
+msgstr "노트북에서만 표시"
+
+#: usr/bin/voidbr-river-tweaks:173
+msgid "Bateria"
+msgstr "배터리"
+
+#: usr/bin/voidbr-river-tweaks:174
+msgid "Luz noturna e manter acordado"
+msgstr "야간 모드와 깨어 있기"
+
+#: usr/bin/voidbr-river-tweaks:174
+msgid "dois botões"
+msgstr "버튼 두 개"
+
+#: usr/bin/voidbr-river-tweaks:175
+msgid "Bandeja do sistema"
+msgstr "시스템 트레이"
+
+#: usr/bin/voidbr-river-tweaks:175
+msgid "ícones de rede, Bluetooth etc."
+msgstr "네트워크, 블루투스 등의 아이콘"
+
+#: usr/bin/voidbr-river-tweaks:176
+msgid "Notificações"
+msgstr "알림"
+
+#: usr/bin/voidbr-river-tweaks:176
+msgid "sino da central (Super+N)"
+msgstr "알림 센터 종 (Super+N)"
+
+#: usr/bin/voidbr-river-tweaks:181
+msgid "Azul Tokyo Night"
+msgstr "Tokyo Night 파랑"
+
+#: usr/bin/voidbr-river-tweaks:181
+msgid "Ciano"
+msgstr "청록"
+
+#: usr/bin/voidbr-river-tweaks:181
+msgid "Roxo"
+msgstr "보라"
+
+#: usr/bin/voidbr-river-tweaks:182
+msgid "Verde"
+msgstr "초록"
+
+#: usr/bin/voidbr-river-tweaks:182
+msgid "Laranja"
+msgstr "주황"
+
+#: usr/bin/voidbr-river-tweaks:182
+msgid "Amarelo"
+msgstr "노랑"
+
+#: usr/bin/voidbr-river-tweaks:183
+msgid "Vermelho"
+msgstr "빨강"
+
+#: usr/bin/voidbr-river-tweaks:184
+msgid "À esquerda"
+msgstr "왼쪽"
+
+#: usr/bin/voidbr-river-tweaks:184
+msgid "À direita"
+msgstr "오른쪽"
+
+#: usr/bin/voidbr-river-tweaks:186
+msgid "Clique para focar"
+msgstr "클릭하여 포커스"
+
+#: usr/bin/voidbr-river-tweaks:186
+msgid "Ao passar o mouse por cima"
+msgstr "마우스를 올렸을 때"
+
+#: usr/bin/voidbr-river-tweaks:187
+msgid "Sempre segue o mouse"
+msgstr "항상 마우스를 따라감"
+
+#: usr/bin/voidbr-river-tweaks:188
+msgid "No topo (vira a janela principal)"
+msgstr "맨 위 (주 창이 됨)"
+
+#: usr/bin/voidbr-river-tweaks:188
+msgid "No fim da pilha"
+msgstr "스택 맨 아래"
+
+#: usr/bin/voidbr-river-tweaks:189
+msgid "Preencher (corta as sobras)"
+msgstr "채우기 (넘치는 부분 자름)"
+
+#: usr/bin/voidbr-river-tweaks:189
+msgid "Ajustar (mostra inteira)"
+msgstr "맞춤 (전체 표시)"
+
+#: usr/bin/voidbr-river-tweaks:190
+msgid "Centralizar (tamanho original)"
+msgstr "가운데 (원래 크기)"
+
+#: usr/bin/voidbr-river-tweaks:190
+msgid "Esticar"
+msgstr "늘이기"
+
+#: usr/bin/voidbr-river-tweaks:191
+msgid "Lado a lado"
+msgstr "나란히"
+
+#: usr/bin/voidbr-river-tweaks:192 usr/bin/voidbr-river-tweaks:194
+msgid "Nunca"
+msgstr "안 함"
+
+#: usr/bin/voidbr-river-tweaks:192
+msgid "1 minuto"
+msgstr "1분"
+
+#: usr/bin/voidbr-river-tweaks:192 usr/bin/voidbr-river-tweaks:194
+msgid "2 minutos"
+msgstr "2분"
+
+#: usr/bin/voidbr-river-tweaks:192 usr/bin/voidbr-river-tweaks:194
+msgid "5 minutos"
+msgstr "5분"
+
+#: usr/bin/voidbr-river-tweaks:193 usr/bin/voidbr-river-tweaks:194
+msgid "10 minutos"
+msgstr "10분"
+
+#: usr/bin/voidbr-river-tweaks:193 usr/bin/voidbr-river-tweaks:195
+msgid "15 minutos"
+msgstr "15분"
+
+#: usr/bin/voidbr-river-tweaks:193 usr/bin/voidbr-river-tweaks:195
+msgid "30 minutos"
+msgstr "30분"
+
+#: usr/bin/voidbr-river-tweaks:195
+msgid "1 hora"
+msgstr "1시간"
+
+#: usr/bin/voidbr-river-tweaks:199
+msgid "Terminal"
+msgstr "터미널"
+
+#: usr/bin/voidbr-river-tweaks:200
+msgid "Fechar a janela"
+msgstr "창 닫기"
+
+#: usr/bin/voidbr-river-tweaks:201
+msgid "Sair do River"
+msgstr "River 종료"
+
+#: usr/bin/voidbr-river-tweaks:202 usr/bin/voidbr-river-tweaks:203
+msgid "Abrir aplicativos (fuzzel)"
+msgstr "애플리케이션 열기 (fuzzel)"
+
+#: usr/bin/voidbr-river-tweaks:204
+msgid "Gerenciador de arquivos"
+msgstr "파일 관리자"
+
+#: usr/bin/voidbr-river-tweaks:205
+msgid "Bloquear a tela"
+msgstr "화면 잠금"
+
+#: usr/bin/voidbr-river-tweaks:207
+msgid "Próxima janela"
+msgstr "다음 창"
+
+#: usr/bin/voidbr-river-tweaks:208
+msgid "Janela anterior"
+msgstr "이전 창"
+
+#: usr/bin/voidbr-river-tweaks:209
+msgid "Trocar com a próxima"
+msgstr "다음 창과 바꾸기"
+
+#: usr/bin/voidbr-river-tweaks:210
+msgid "Trocar com a anterior"
+msgstr "이전 창과 바꾸기"
+
+#: usr/bin/voidbr-river-tweaks:211
+msgid "Janela flutuante / encaixada"
+msgstr "창 띄우기 / 타일"
+
+#: usr/bin/voidbr-river-tweaks:212
+msgid "Tela cheia"
+msgstr "전체 화면"
+
+#: usr/bin/voidbr-river-tweaks:213
+msgid "Tornar a janela principal"
+msgstr "주 창으로 만들기"
+
+#: usr/bin/voidbr-river-tweaks:214
+msgid "Menu de energia (sair, desligar…)"
+msgstr "전원 메뉴 (로그아웃, 시스템 종료…)"
+
+#: usr/bin/voidbr-river-tweaks:215
+msgid "Central de notificações"
+msgstr "알림 센터"
+
+#: usr/bin/voidbr-river-tweaks:216
+msgid "Guia de atalhos"
+msgstr "단축키 안내"
+
+#: usr/bin/voidbr-river-tweaks:217
+msgid "Capturar uma área da tela"
+msgstr "화면 일부 캡처"
+
+#: usr/bin/voidbr-river-tweaks:218
+msgid "Capturar a tela inteira"
+msgstr "전체 화면 캡처"
+
+#: usr/bin/voidbr-river-tweaks:219
+msgid "Capturar uma área e anotar"
+msgstr "영역 캡처 후 주석 달기"
+
+#: usr/bin/voidbr-river-tweaks:220
+msgid "Histórico da área de transferência"
+msgstr "클립보드 기록"
+
+#: usr/bin/voidbr-river-tweaks:221
+msgid "Diminuir a área principal"
+msgstr "주 영역 좁히기"
+
+#: usr/bin/voidbr-river-tweaks:222
+msgid "Aumentar a área principal"
+msgstr "주 영역 넓히기"
+
+#: usr/bin/voidbr-river-tweaks:223
+msgid "Mover a janela (arrastar)"
+msgstr "창 이동 (끌기)"
+
+#: usr/bin/voidbr-river-tweaks:224
+msgid "Redimensionar a janela (arrastar)"
+msgstr "창 크기 조절 (끌기)"
+
+#: usr/bin/voidbr-river-tweaks:346
+#, python-format
+msgid "%s não encontrado: use o Padrão VoidBR para recriar."
+msgstr "%s을(를) 찾을 수 없습니다. VoidBR 기본값으로 다시 만드세요."
+
+#: usr/bin/voidbr-river-tweaks:436
+msgid "botão esquerdo"
+msgstr "왼쪽 버튼"
+
+#: usr/bin/voidbr-river-tweaks:436
+msgid "botão direito"
+msgstr "오른쪽 버튼"
+
+#: usr/bin/voidbr-river-tweaks:437
+msgid "botão do meio"
+msgstr "가운데 버튼"
+
+#: usr/bin/voidbr-river-tweaks:442
+msgid "Ir para a tag (área de trabalho)"
+msgstr "태그(작업 공간)로 이동"
+
+#: usr/bin/voidbr-river-tweaks:443
+msgid "Mandar a janela para a tag"
+msgstr "창을 태그로 보내기"
+
+#: usr/bin/voidbr-river-tweaks:563
+msgid "barra"
+msgstr "바"
+
+#: usr/bin/voidbr-river-tweaks:563
+msgid "tema e ícones"
+msgstr "테마와 아이콘"
+
+#: usr/bin/voidbr-river-tweaks:563
+msgid "teclado, mouse e bordas"
+msgstr "키보드, 마우스, 테두리"
+
+#: usr/bin/voidbr-river-tweaks:564
+msgid "janelas"
+msgstr "창"
+
+#: usr/bin/voidbr-river-tweaks:564
+msgid "papel de parede"
+msgstr "배경 화면"
+
+#: usr/bin/voidbr-river-tweaks:564
+msgid "tela de bloqueio"
+msgstr "잠금 화면"
+
+#: usr/bin/voidbr-river-tweaks:565
+msgid "energia"
+msgstr "전원"
+
+#: usr/bin/voidbr-river-tweaks:572
+msgid "⏳ Gravando os ajustes…"
+msgstr "⏳ 설정 저장 중…"
+
+#: usr/bin/voidbr-river-tweaks:585
+#, python-format
+msgid "⏳ Aplicando: %s…"
+msgstr "⏳ 적용 중: %s…"
+
+#: usr/bin/voidbr-river-tweaks:602
+#, python-format
+msgid "⏳ Guardando os arquivos atuais em %s…"
+msgstr "⏳ 현재 파일을 %s에 보관하는 중…"
+
+#: usr/bin/voidbr-river-tweaks:610
+msgid "⏳ Voltando as configurações do VoidBR…"
+msgstr "⏳ VoidBR 설정으로 되돌리는 중…"
+
+#: usr/bin/voidbr-river-tweaks:624
+#, python-format
+msgid "%s não encontrado (pacote river)."
+msgstr "%s을(를) 찾을 수 없습니다 (river 패키지)."
+
+#: usr/bin/voidbr-river-tweaks:647 usr/bin/voidbr-river-tweaks:648
+#, python-format
+msgid "%s (atual)"
+msgstr "%s (현재)"
+
+#: usr/bin/voidbr-river-tweaks:676
+msgid "Diminuir a fonte (Ctrl -)"
+msgstr "글꼴 작게 (Ctrl -)"
+
+#: usr/bin/voidbr-river-tweaks:677
+msgid "Tamanho normal (Ctrl 0)"
+msgstr "기본 크기 (Ctrl 0)"
+
+#: usr/bin/voidbr-river-tweaks:678
+msgid "Aumentar a fonte (Ctrl +)"
+msgstr "글꼴 크게 (Ctrl +)"
+
+#: usr/bin/voidbr-river-tweaks:686
+msgid "📝 Editar o init do River"
+msgstr "📝 River init 편집"
+
+#: usr/bin/voidbr-river-tweaks:687
+msgid "ℹ️ Sobre / Créditos"
+msgstr "ℹ️ 정보 / 만든 사람"
+
+#: usr/bin/voidbr-river-tweaks:714
+msgid "Barra, aparência, janelas, papel de parede, teclado, mouse e energia"
+msgstr "바, 모양, 창, 배경 화면, 키보드, 마우스, 전원"
+
+#: usr/bin/voidbr-river-tweaks:723
+msgid "🧱 Barra"
+msgstr "🧱 바"
+
+#: usr/bin/voidbr-river-tweaks:724
+msgid "🎨 Aparência"
+msgstr "🎨 모양"
+
+#: usr/bin/voidbr-river-tweaks:725
+msgid "🪟 Janelas"
+msgstr "🪟 창"
+
+#: usr/bin/voidbr-river-tweaks:726
+msgid "🖼️ Papel de parede"
+msgstr "🖼️ 배경 화면"
+
+#: usr/bin/voidbr-river-tweaks:727
+msgid "⌨️ Teclado, mouse e atalhos"
+msgstr "⌨️ 키보드, 마우스, 단축키"
+
+#: usr/bin/voidbr-river-tweaks:728
+msgid "🔋 Energia"
+msgstr "🔋 전원"
+
+#: usr/bin/voidbr-river-tweaks:740
+msgid "🌐 Idioma e região"
+msgstr "🌐 언어 및 지역"
+
+#: usr/bin/voidbr-river-tweaks:744
+#, python-format
+msgid "aba Idioma e região desligada: %s"
+msgstr "언어 및 지역 탭 꺼짐: %s"
+
+#: usr/bin/voidbr-river-tweaks:756
+msgid "🔐 Tela de login"
+msgstr "🔐 로그인 화면"
+
+#: usr/bin/voidbr-river-tweaks:761
+#, python-format
+msgid "aba Tela de login desligada: %s"
+msgstr "로그인 화면 탭 비활성화: %s"
+
+#: usr/bin/voidbr-river-tweaks:771
+msgid "🔵 Padrão River"
+msgstr "🔵 River 기본값"
+
+#: usr/bin/voidbr-river-tweaks:772
+msgid "Volta ao River original: o init de exemplo do pacote river, sem barra, papel de parede nem nada do VoidBR."
+msgstr "원래 River로 돌아갑니다. river 패키지의 예제 init으로, 바나 배경 화면 등 VoidBR의 것은 없습니다."
+
+#: usr/bin/voidbr-river-tweaks:776
+msgid "↩️ Padrão VoidBR"
+msgstr "↩️ VoidBR 기본값"
+
+#: usr/bin/voidbr-river-tweaks:777
+msgid "Volta ao visual VoidBR completo: barra em ilha, cores Tokyo Night, atalhos e papel de parede."
+msgstr "VoidBR 모양으로 완전히 돌아갑니다. 섬 모양 바, Tokyo Night 색상, 단축키, 배경 화면."
+
+#: usr/bin/voidbr-river-tweaks:782
+msgid "✅ Aplicar"
+msgstr "✅ 적용"
+
+#: usr/bin/voidbr-river-tweaks:863
+msgid "Barra (Waybar)"
+msgstr "바 (Waybar)"
+
+#: usr/bin/voidbr-river-tweaks:864
+msgid "Estilo"
+msgstr "스타일"
+
+#: usr/bin/voidbr-river-tweaks:865
+msgid "Ilha VoidBR: flutua 4 px longe da borda, com cantos arredondados."
+msgstr "VoidBR 섬: 가장자리에서 4 px 떨어져 떠 있고 모서리가 둥급니다."
+
+#: usr/bin/voidbr-river-tweaks:867
+msgid "Posição na tela"
+msgstr "화면 위치"
+
+#: usr/bin/voidbr-river-tweaks:868
+msgid "Altura"
+msgstr "높이"
+
+#: usr/bin/voidbr-river-tweaks:869
+msgid "Módulos da direita"
+msgstr "오른쪽 모듈"
+
+#: usr/bin/voidbr-river-tweaks:873
+msgid "O menu VoidBR, as tags, o relógio e o botão de desligar ficam sempre."
+msgstr "VoidBR 메뉴, 태그, 시계, 전원 버튼은 항상 남습니다."
+
+#: usr/bin/voidbr-river-tweaks:877
+msgid "Tema"
+msgstr "테마"
+
+#: usr/bin/voidbr-river-tweaks:879
+msgid "Tema GTK"
+msgstr "GTK 테마"
+
+#: usr/bin/voidbr-river-tweaks:880
+msgid "Visual dos apps GTK (Firefox, Thunar, este app…) e da tela de bloqueio."
+msgstr "GTK 앱(Firefox, Thunar, 이 앱…)과 잠금 화면의 모양."
+
+#: usr/bin/voidbr-river-tweaks:883
+msgid "Ícones"
+msgstr "아이콘"
+
+#: usr/bin/voidbr-river-tweaks:884
+msgid "Ícones dos apps e do lançador (fuzzel)."
+msgstr "앱과 실행기(fuzzel)의 아이콘."
+
+#: usr/bin/voidbr-river-tweaks:886
+msgid "Cursor"
+msgstr "커서"
+
+#: usr/bin/voidbr-river-tweaks:887
+msgid "Tamanho do cursor"
+msgstr "커서 크기"
+
+#: usr/bin/voidbr-river-tweaks:888
+msgid "Bordas das janelas"
+msgstr "창 테두리"
+
+#: usr/bin/voidbr-river-tweaks:889
+msgid "Cor de destaque"
+msgstr "강조 색상"
+
+#: usr/bin/voidbr-river-tweaks:890
+msgid "Borda da janela em foco e tag atual na barra."
+msgstr "포커스된 창의 테두리와 바의 현재 태그."
+
+#: usr/bin/voidbr-river-tweaks:891
+msgid "Largura da borda"
+msgstr "테두리 너비"
+
+#: usr/bin/voidbr-river-tweaks:895
+msgid "Arrumação (rivertile)"
+msgstr "배치 (rivertile)"
+
+#: usr/bin/voidbr-river-tweaks:896
+msgid "Área principal"
+msgstr "주 영역"
+
+#: usr/bin/voidbr-river-tweaks:897
+msgid "Onde fica a janela principal; as outras se dividem no resto."
+msgstr "주 창의 위치입니다. 나머지 창은 남은 공간을 나눕니다."
+
+#: usr/bin/voidbr-river-tweaks:899
+msgid "Tamanho da área principal"
+msgstr "주 영역 크기"
+
+#: usr/bin/voidbr-river-tweaks:900
+msgid "Super+Alt+H / Super+Alt+L mudam na hora, sem gravar."
+msgstr "Super+Alt+H / Super+Alt+L로 저장하지 않고 바로 바꿉니다."
+
+#: usr/bin/voidbr-river-tweaks:901
+msgid "Espaço entre as janelas"
+msgstr "창 사이 간격"
+
+#: usr/bin/voidbr-river-tweaks:902
+msgid "Comportamento"
+msgstr "동작"
+
+#: usr/bin/voidbr-river-tweaks:903
+msgid "Foco"
+msgstr "포커스"
+
+#: usr/bin/voidbr-river-tweaks:904
+msgid "Janelas novas entram"
+msgstr "새 창 위치"
+
+#: usr/bin/voidbr-river-tweaks:908
+msgid "Papel de parede"
+msgstr "배경 화면"
+
+#: usr/bin/voidbr-river-tweaks:910
+msgid "Imagem"
+msgstr "이미지"
+
+#: usr/bin/voidbr-river-tweaks:911
+#, python-format
+msgid "Imagens de %s (voidbr-wallpapers)."
+msgstr "%s의 이미지 (voidbr-wallpapers)."
+
+#: usr/bin/voidbr-river-tweaks:912
+msgid "📂 Escolher outra imagem…"
+msgstr "📂 다른 이미지 선택…"
+
+#: usr/bin/voidbr-river-tweaks:916
+msgid "Modo"
+msgstr "모드"
+
+#: usr/bin/voidbr-river-tweaks:917
+msgid "Usar também na tela de bloqueio"
+msgstr "잠금 화면에도 사용"
+
+#: usr/bin/voidbr-river-tweaks:918
+msgid "Desligado: a tela de bloqueio fica só com a cor de fundo."
+msgstr "꺼짐: 잠금 화면에 배경색만 표시됩니다."
+
+#: usr/bin/voidbr-river-tweaks:923
+msgid "Teclado"
+msgstr "키보드"
+
+#: usr/bin/voidbr-river-tweaks:924
+msgid "ℹ️ O layout do teclado é o do sistema, o mesmo do terminal e da tela de login: troque na aba 🌐 Idioma e região."
+msgstr "ℹ️ 키보드 배열은 시스템 설정으로, 터미널과 로그인 화면과 같습니다. 🌐 언어 및 지역 탭에서 바꾸세요."
+
+#: usr/bin/voidbr-river-tweaks:926
+msgid "Atraso para repetir a tecla"
+msgstr "키 반복 지연"
+
+#: usr/bin/voidbr-river-tweaks:927
+msgid "Velocidade da repetição"
+msgstr "반복 속도"
+
+#: usr/bin/voidbr-river-tweaks:928
+msgid "Mouse e touchpad"
+msgstr "마우스와 터치패드"
+
+#: usr/bin/voidbr-river-tweaks:929
+msgid "Tocar para clicar"
+msgstr "탭하여 클릭"
+
+#: usr/bin/voidbr-river-tweaks:929
+msgid "Só para touchpads."
+msgstr "터치패드 전용."
+
+#: usr/bin/voidbr-river-tweaks:930
+msgid "Rolagem natural"
+msgstr "자연스러운 스크롤"
+
+#: usr/bin/voidbr-river-tweaks:930
+msgid "Rolagem invertida, como no celular."
+msgstr "휴대폰처럼 반대 방향 스크롤."
+
+#: usr/bin/voidbr-river-tweaks:931
+msgid "Velocidade do ponteiro"
+msgstr "포인터 속도"
+
+#: usr/bin/voidbr-river-tweaks:932
+msgid "0 é o normal do libinput."
+msgstr "0이 libinput 기본값입니다."
+
+#: usr/bin/voidbr-river-tweaks:933
+msgid "Atalhos (do ~/.config/river/init)"
+msgstr "단축키 (~/.config/river/init)"
+
+#: usr/bin/voidbr-river-tweaks:939
+msgid "Inatividade"
+msgstr "비활성"
+
+#: usr/bin/voidbr-river-tweaks:940
+msgid "Bloquear a tela depois de"
+msgstr "화면 잠금 대기 시간"
+
+#: usr/bin/voidbr-river-tweaks:941
+msgid "A tela bloqueia também antes de suspender e por Super+L."
+msgstr "일시 중지하기 전과 Super+L을 누를 때도 화면이 잠깁니다."
+
+#: usr/bin/voidbr-river-tweaks:942
+msgid "Apagar a tela depois de"
+msgstr "화면 끄기 대기 시간"
+
+#: usr/bin/voidbr-river-tweaks:943
+msgid "O botão ☕ (manter acordado) da barra pausa os dois enquanto estiver ligado."
+msgstr "바의 ☕ 버튼(깨어 있기)이 켜져 있는 동안 둘 다 멈춥니다."
+
+#: usr/bin/voidbr-river-tweaks:961
+msgid "Para mudar atalhos: menu ☰ → Editar o init do River. Valem no próximo login."
+msgstr "단축키 변경: 메뉴 ☰ → River init 편집. 다음 로그인부터 적용됩니다."
+
+#: usr/bin/voidbr-river-tweaks:1031
+msgid "✔ Pronto."
+msgstr "✔ 완료."
+
+#: usr/bin/voidbr-river-tweaks:1032
+msgid "✔ Pronto — o River não está rodando: as mudanças valem no próximo login."
+msgstr "✔ 완료 — River가 실행 중이 아닙니다. 변경 사항은 다음 로그인부터 적용됩니다."
+
+#: usr/bin/voidbr-river-tweaks:1062
+msgid "ℹ️ Nada mudou."
+msgstr "ℹ️ 바뀐 것이 없습니다."
+
+#: usr/bin/voidbr-river-tweaks:1066
+#, python-format
+msgid "✅ Aplicado: %s."
+msgstr "✅ 적용됨: %s."
+
+#: usr/bin/voidbr-river-tweaks:1068
+#, python-format
+msgid "✅ Aplicado: %s. Vale no próximo login."
+msgstr "✅ 적용됨: %s. 다음 로그인부터 적용됩니다."
+
+#: usr/bin/voidbr-river-tweaks:1073
+msgid "Restaurar o padrão VoidBR?"
+msgstr "VoidBR 기본값으로 되돌릴까요?"
+
+#: usr/bin/voidbr-river-tweaks:1074
+msgid "Barra, atalhos, cores, papel de parede, tela de bloqueio e menus voltam ao padrão do VoidBR, e na hora. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "바, 단축키, 색상, 배경 화면, 잠금 화면, 메뉴가 바로 VoidBR 기본값으로 돌아갑니다. 현재 파일은 ~/.voidbr-skel-backup-<날짜>에 보관됩니다."
+
+#: usr/bin/voidbr-river-tweaks:1078
+msgid "Voltar ao River original?"
+msgstr "원래 River로 돌아갈까요?"
+
+#: usr/bin/voidbr-river-tweaks:1079
+msgid "O init vira o exemplo do pacote river: sem barra, sem papel de parede, sem bloqueio de tela e com os atalhos originais (Super+Shift+Enter abre o terminal). Vale no próximo login. Para voltar, rode voidbr-river-tweaks --padrao-voidbr no terminal. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "init이 river 패키지의 예제로 바뀝니다. 바, 배경 화면, 화면 잠금이 없고 원래 단축키를 씁니다(Super+Shift+Enter로 터미널). 다음 로그인부터 적용됩니다. 되돌리려면 터미널에서 voidbr-river-tweaks --padrao-voidbr를 실행하세요. 현재 파일은 ~/.voidbr-skel-backup-<날짜>에 보관됩니다."
+
+#: usr/bin/voidbr-river-tweaks:1084
+msgid "Cancelar"
+msgstr "취소"
+
+#: usr/bin/voidbr-river-tweaks:1084
+msgid "Restaurar"
+msgstr "되돌리기"
+
+#: usr/bin/voidbr-river-tweaks:1111
+msgid "River original"
+msgstr "원래 River"
+
+#: usr/bin/voidbr-river-tweaks:1114
+#, python-format
+msgid "✅ Padrão %s restaurado e aplicado. Backup em %s."
+msgstr "✅ %s 기본값으로 되돌리고 적용했습니다. 백업: %s."
+
+#: usr/bin/voidbr-river-tweaks:1116
+#, python-format
+msgid "✅ Padrão %s restaurado; vale no próximo login. Backup em %s."
+msgstr "✅ %s 기본값으로 되돌렸습니다. 다음 로그인부터 적용됩니다. 백업: %s."
+
+#: usr/bin/voidbr-river-tweaks:1121
+msgid "Imagem do papel de parede"
+msgstr "배경 화면 이미지"
+
+#: usr/bin/voidbr-river-tweaks:1123
+msgid "Imagens"
+msgstr "이미지"
+
+#: usr/bin/voidbr-river-tweaks:1146
+msgid "ℹ️ Init aberto no editor. Os atalhos novos valem no próximo login."
+msgstr "ℹ️ init을 편집기에서 열었습니다. 새 단축키는 다음 로그인부터 적용됩니다."
+
+#: usr/bin/voidbr-river-tweaks:1148
+#, python-format
+msgid "⚠️ Não consegui abrir o editor: %s"
+msgstr "⚠️ 편집기를 열 수 없습니다: %s"
+
+#: usr/bin/voidbr-river-tweaks:1184
+msgid ""
+"Ajustes do River do VoidBR:\n"
+"barra, aparência, janelas, papel de parede,\n"
+"teclado, mouse e energia."
+msgstr ""
+"VoidBR River 설정:\n"
+"바, 모양, 창, 배경 화면,\n"
+"키보드, 마우스, 전원."
+
+#: usr/bin/voidbr-river-tweaks:1213
+msgid ""
+"Uso: voidbr-river-tweaks [--aba barra|aparencia|janelas|papel|teclado|energia|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-river]"
+msgstr ""
+"사용법: voidbr-river-tweaks [--aba barra|aparencia|janelas|papel|teclado|energia|regiao|login]\n"
+"                           [--padrao-voidbr | --padrao-river]"
+
+#: usr/bin/voidbr-river-tweaks:1220
+#, python-format
+msgid "Padrão %s restaurado. Backup em %s"
+msgstr "%s 기본값으로 되돌렸습니다. 백업: %s"
+
+#: usr/bin/voidbr-river-tweaks:1222
+#, python-format
+msgid "Padrão %s restaurado. Backup em %s (vale no próximo login)"
+msgstr "%s 기본값으로 되돌렸습니다. 백업: %s (다음 로그인부터 적용)"

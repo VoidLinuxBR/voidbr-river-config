@@ -1,5 +1,9 @@
 #!/bin/sh
 # ====================================================================
+# Tradução (gettext): textos em pt_BR, traduzidos por /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-river-nightlight.mo
+export TEXTDOMAINDIR=/usr/share/locale
+export TEXTDOMAIN=voidbr-river-nightlight
+command -v gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
 # VoidBR River - Luz noturna (wlsunset) para a Waybar
 # Uso: voidbr-river-nightlight          -> estado em JSON
 #      voidbr-river-nightlight toggle   -> liga/desliga
@@ -15,8 +19,9 @@ if [ "$1" = toggle ]; then
 	exit 0
 fi
 
+# texto da dica traduzido; \\n vira quebra de linha no JSON
 if pgrep -x wlsunset >/dev/null; then
-	printf '{"text":"󰖔","class":"on","tooltip":"Luz noturna: ligada (18:30 - 06:30)\\nClique para desligar"}\n'
+	printf '{"text":"󰖔","class":"on","tooltip":"%s\\n%s"}\n' "$(gettext 'Luz noturna: ligada (18:30 - 06:30)')" "$(gettext 'Clique para desligar')"
 else
-	printf '{"text":"󰖙","class":"off","tooltip":"Luz noturna: desligada\\nClique para ligar"}\n'
+	printf '{"text":"󰖙","class":"off","tooltip":"%s\\n%s"}\n' "$(gettext 'Luz noturna: desligada')" "$(gettext 'Clique para ligar')"
 fi

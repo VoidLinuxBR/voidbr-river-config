@@ -3,7 +3,7 @@
 #
 #   voidbr-river-tweaks
 #   Created: sex 20 nov 2026 12:14:00 -04
-#   Altered: sex 11 dez 2026 06:37:58 -04
+#   Altered: sáb 12 dez 2026 08:50:00 -04
 #
 #   Copyright (c) 2026, Vilmar Catafesta <vcatafesta@gmail.com>
 #   Copyright (c) 2026, VoidLinuxBR Team
@@ -34,6 +34,8 @@
 #   - v1.5 (2026-12-11): Textos traduzidos (gettext, domínio voidbr-river-tweaks): o app
 #     segue o idioma do sistema, como nos outros sabores. O lançador passa a ser o
 #     voidbr-river-fuzzel (texto de busca traduzido).
+#   - v1.6 (2026-12-12): Na aba "🌐 Idioma e região" a barra de botões de baixo
+#     some (cada parte da aba tem o próprio botão; eram dois "Aplicar").
 #
 #   Redistribution and use in source and binary forms, with or without
 #   modification, are permitted provided that the following conditions
@@ -100,7 +102,7 @@ _ = gettext.gettext
 gi.require_version("Gtk", "4.0")
 from gi.repository import Gtk, GLib, Gio
 
-VERSAO = "1.5"
+VERSAO = "1.6"
 APP_ID = "org.voidbr.RiverTweaks"
 
 HOME = os.path.expanduser("~")
@@ -785,6 +787,11 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         for b in (b_river, b_voidbr, self.b_aplicar):
             linha.append(b)
         caixa.append(linha)
+        # na aba "Idioma e região" cada parte tem o próprio botão: a barra daqui some lá
+        try:
+            voidbr_regiao_aba.esconder_na_aba(self.abas, self.indice_aba.get("regiao"), linha)
+        except (NameError, AttributeError):
+            pass  # sem a aba, ou voidbr-utils antigo
 
         self.recarregar()
         if aba_inicial in self.indice_aba:

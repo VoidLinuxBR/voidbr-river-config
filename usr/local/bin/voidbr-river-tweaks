@@ -3,7 +3,7 @@
 #
 #   voidbr-river-tweaks
 #   Created: sex 20 nov 2026 12:14:00 -04
-#   Altered: ter 15 dez 2026 12:54:18 -04
+#   Altered: qua 16 dez 2026 00:28:54 -04
 #
 #   Copyright (c) 2026, Vilmar Catafesta <vcatafesta@gmail.com>
 #   Copyright (c) 2026, VoidLinuxBR Team
@@ -43,6 +43,8 @@
 #     barra de status.
 #     Os botões de padrão marcam o modo antes de restaurar (ao sair do modo
 #     Usuário, a configuração dele é guardada).
+#   - v1.8 (2026-12-16): Os números ao lado das barras de ajuste aparecem desde o início
+#     (antes, um ajuste que começava no mínimo ficava sem o número).
 #
 #   Redistribution and use in source and binary forms, with or without
 #   modification, are permitted provided that the following conditions
@@ -109,7 +111,7 @@ _ = gettext.gettext
 gi.require_version("Gtk", "4.0")
 from gi.repository import Gtk, GLib, Gio
 
-VERSAO = "1.7"
+VERSAO = "1.8"
 APP_ID = "org.voidbr.RiverTweaks"
 
 HOME = os.path.expanduser("~")
@@ -866,6 +868,8 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         esc.set_draw_value(False)
         val = Gtk.Label(xalign=1, width_chars=7)
         esc.connect("value-changed", lambda e: val.set_text(f"{int(e.get_value())}{sufixo}"))
+        # o rótulo já nasce com o valor: no mínimo, set_value() não dispara o sinal
+        val.set_text(f"{int(esc.get_value())}{sufixo}")
         g.attach(esc, 1, g._linha, 1, 1)
         g.attach(val, 2, g._linha, 1, 1)
         self._avanca(g, dica)
